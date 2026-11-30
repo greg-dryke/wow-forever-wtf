@@ -4,7 +4,7 @@ ItemRackUser = {
 ["LastAudit"] = {
 ["Details"] = {
 },
-["Timestamp"] = "2026-11-12 22:42:37",
+["Timestamp"] = "2026-11-25 02:10:28",
 ["FixedCount"] = 0,
 ["IssuesFound"] = 0,
 },
@@ -23,56 +23,108 @@ ItemRackUser = {
 "ItemRackUser.EventStack was missing. Initialized. (AUTO-FIXED)",
 },
 ["Timestamp"] = "2026-11-07 23:53:46",
-["FixedCount"] = 1,
 ["IssuesFound"] = 1,
+["FixedCount"] = 1,
 },
 ["Equip20Scale"] = 1,
 ["OptSizeBigger"] = "OFF",
 ["OptScale"] = 1,
 ["OptSizeBiggest"] = "OFF",
-["Sets"] = {
-["~CombatQueue"] = {
-["equip"] = {
+["Events"] = {
+["Enabled"] = {
 },
+["Set"] = {
 },
-["~BaseGear"] = {
-["equip"] = {
-},
-["old"] = {
-},
-},
-["~Unequip"] = {
-["equip"] = {
-},
+["ScriptApprovals"] = {
 },
 },
 ["Queues"] = {
 },
-["EventStateMigrationReport"] = {
-["slotsMigrated"] = 0,
-["source"] = "none",
-["slotsReleasedForMismatch"] = 0,
-["slotsWithoutPrior"] = 0,
-["issues"] = {
-},
-["framesMigrated"] = 0,
-["candidates"] = 0,
-},
+["EventStateMigrationVersion"] = 1,
 ["QueuesEnabled"] = {
+},
+["BurntQueueItems"] = {
 },
 ["EventState"] = {
 ["revision"] = 0,
-["byEvent"] = {
+["frames"] = {
 },
 ["order"] = {
 },
-["schema"] = 1,
-["frames"] = {
+["byEvent"] = {
 },
+["schema"] = 1,
 ["nextFrameId"] = 1,
 },
-["BreakoutSpacing"] = 4,
 ["Locked"] = "OFF",
+["EnableEvents"] = "ON",
+["OptSizeDefault"] = "ON",
+["CharMenuWrapValue"] = 3,
+["Hidden"] = {
+},
+["EquipTimers"] = {
+[0] = {
+["id"] = "2516::::::::6:1485:::::::::",
+["used"] = true,
+["time"] = 794923.694,
+["hasPenalty"] = false,
+},
+[10] = {
+["id"] = "10636::::::::6:1485::11:::::::",
+["used"] = true,
+["time"] = 795224.84,
+["hasPenalty"] = false,
+},
+[16] = {
+["id"] = "1383::::::::6:1485::11:::::::",
+["used"] = true,
+["time"] = 795222.535,
+["hasPenalty"] = false,
+},
+[5] = {
+["id"] = "6059::::::::6:1485::11:::::::",
+["used"] = true,
+["time"] = 795220.659,
+["hasPenalty"] = false,
+},
+},
+["SetMenuWrapValue"] = 3,
+["EnablePerSetQueues"] = "OFF",
+["EnableQueues"] = "ON",
+["QuickAccessMenuSide"] = "Saved",
+["QueueMigrationReport"] = {
+["entriesQuarantined"] = 0,
+["toVersion"] = 2,
+["legacySettingsAvailable"] = false,
+["enabledValuesVisited"] = 0,
+["queuesVisited"] = 0,
+["slotKeysNormalized"] = 0,
+["boundariesInserted"] = 0,
+["enabledValuesChanged"] = 0,
+["queuesQuarantined"] = 0,
+["fromVersion"] = 2,
+["enabledValuesQuarantined"] = 0,
+["entriesChanged"] = 0,
+["entriesVisited"] = 0,
+["queuesCompacted"] = 0,
+["slotKeysQuarantined"] = 0,
+},
+["QueueSchemaVersion"] = 2,
+["QueueMigrationBackup"] = {
+["globalEnabled"] = {
+},
+["global"] = {
+},
+["sets"] = {
+},
+["capturedAt"] = 1794117226,
+["setsEnabled"] = {
+},
+},
+["EventStack"] = {
+},
+["Buttons"] = {
+},
 ["LegacyEventStateBackup"] = {
 ["eventSets"] = {
 },
@@ -123,9 +175,8 @@ ItemRackUser = {
 ["Unequip"] = 1,
 ["Type"] = "Specialization",
 },
-["Drinking"] = {
-["Unequip"] = 1,
-["Type"] = "Buff",
+["Druid Travel"] = {
+["Type"] = "Stance",
 },
 ["Buffs Gained"] = {
 ["Type"] = "Script",
@@ -134,8 +185,9 @@ ItemRackUser = {
 ["Unequip"] = 1,
 ["Type"] = "Specialization",
 },
-["Druid Travel"] = {
-["Type"] = "Stance",
+["Drinking"] = {
+["Unequip"] = 1,
+["Type"] = "Buff",
 },
 },
 ["capturedFrom"] = "v4.58",
@@ -144,66 +196,32 @@ ItemRackUser = {
 ["sets"] = {
 },
 },
-["Buttons"] = {
+["BreakoutSpacing"] = 4,
+["EventStateMigrationReport"] = {
+["slotsMigrated"] = 0,
+["source"] = "none",
+["candidates"] = 0,
+["slotsWithoutPrior"] = 0,
+["issues"] = {
 },
-["EventStack"] = {
+["framesMigrated"] = 0,
+["slotsReleasedForMismatch"] = 0,
 },
-["QueueMigrationBackup"] = {
-["globalEnabled"] = {
-},
-["global"] = {
-},
-["sets"] = {
-},
-["capturedAt"] = 1794117226,
-["setsEnabled"] = {
-},
-},
-["EquipTimers"] = {
-[0] = {
-["id"] = "2516::::::::1:1485:::::::::",
-["used"] = true,
-["time"] = 629.626,
-["hasPenalty"] = false,
-},
-},
-["SetMenuWrapValue"] = 3,
-["Hidden"] = {
-},
-["EnableQueues"] = "ON",
-["QuickAccessMenuSide"] = "Saved",
-["EnablePerSetQueues"] = "OFF",
-["QueueSchemaVersion"] = 2,
-["QueueMigrationReport"] = {
-["entriesQuarantined"] = 0,
-["toVersion"] = 2,
-["legacySettingsAvailable"] = false,
-["enabledValuesVisited"] = 0,
-["queuesVisited"] = 0,
-["slotKeysNormalized"] = 0,
-["boundariesInserted"] = 0,
-["enabledValuesChanged"] = 0,
-["queuesQuarantined"] = 0,
-["fromVersion"] = 2,
-["enabledValuesQuarantined"] = 0,
-["entriesChanged"] = 0,
-["entriesVisited"] = 0,
-["queuesCompacted"] = 0,
-["slotKeysQuarantined"] = 0,
-},
-["CharMenuWrapValue"] = 3,
-["OptSizeDefault"] = "ON",
-["EnableEvents"] = "ON",
-["BurntQueueItems"] = {
-},
-["EventStateMigrationVersion"] = 1,
 ["MenuScale"] = 0.85,
-["Events"] = {
-["Enabled"] = {
+["Sets"] = {
+["~CombatQueue"] = {
+["equip"] = {
 },
-["ScriptApprovals"] = {
 },
-["Set"] = {
+["~BaseGear"] = {
+["equip"] = {
+},
+["old"] = {
+},
+},
+["~Unequip"] = {
+["equip"] = {
+},
 },
 },
 }

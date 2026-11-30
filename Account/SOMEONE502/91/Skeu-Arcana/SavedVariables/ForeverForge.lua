@@ -2,10 +2,10 @@
 ForeverForgeCharDB = {
 ["adoptedLegacy"] = true,
 ["fullName"] = "Skeu Arcana",
-["mirrorKey"] = "Skeu Arcana-CAMWOWUS2Realm3PvE",
+["mirrorKey"] = "Skeu Arcana-",
 ["settings"] = {
 },
-["inventoryKey"] = "Skeu Arcana-CAMWOWUS2Realm3PvE",
+["inventoryKey"] = "Skeu Arcana-",
 ["upgradeStatsMoved"] = true,
 ["ledgerGen"] = 1,
 }

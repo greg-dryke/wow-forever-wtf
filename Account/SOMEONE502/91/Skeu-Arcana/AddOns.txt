@@ -19,7 +19,7 @@ Altoholic_Search: enabled
 Altoholic_Summary: enabled
 AttackTip: enabled
 Auctionator: enabled
-BagBrother: enabled
+BagBrother: disabled
 Bagnon: enabled
 Bagnon_Bank: enabled
 Bagnon_Config: enabled
@@ -47,9 +47,9 @@ Details_Streamer: enabled
 Details_TinyThreat: enabled
 Details_Vanguard: enabled
 FishingBuddy: enabled
-ForeverForge: enabled
+ForeverForge: disabled
 ForeverForge_Auction: enabled
-GearQuestForever: enabled
+GearQuestForever: disabled
 GearQuestForever_DRUID: enabled
 GearQuestForever_HUNTER: enabled
 GearQuestForever_MAGE: enabled

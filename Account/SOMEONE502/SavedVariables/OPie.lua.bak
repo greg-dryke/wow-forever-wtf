@@ -17,15 +17,15 @@ OPie_SavedData = {
 ["RingKeeper"] = {
 ["buffs"] = {
 {
-["sliceToken"] = "ABueUtGVQIw",
 ["id"] = 6756,
+["sliceToken"] = "ABueUtGVQIw",
 },
 {
-["sliceToken"] = "ABueUtGVQIe",
 ["id"] = 782,
+["sliceToken"] = "ABueUtGVQIe",
 },
-["name"] = "buffs",
 ["save"] = true,
+["name"] = "buffs",
 ["limit"] = "DRUID",
 },
 ["OPieFlagStore"] = {

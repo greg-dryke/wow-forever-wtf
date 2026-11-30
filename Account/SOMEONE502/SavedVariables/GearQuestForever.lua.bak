@@ -36,21 +36,25 @@ GearQuestForeverDB = {
 ["ringSlot2"] = true,
 },
 ["weaponFilter"] = {
+["play:PALADIN:retribution"] = {
+},
+["play:PRIEST:shadow"] = {
+},
+["play:MAGE:frost"] = {
+},
 ["play:DRUID:feral"] = {
 },
 ["play:HUNTER:beast_mastery"] = {
 },
-["play:PRIEST:shadow"] = {
-},
-["play:PALADIN:retribution"] = {
+["play:SHAMAN:elemental"] = {
 },
 },
 ["preview"] = {
 ["enabled"] = false,
 ["faction"] = "Horde",
-["level"] = 30,
-["loginCharacterKey"] = "Player-6929-00D6FCC8",
-["class"] = "DRUID",
+["level"] = 3,
+["loginCharacterKey"] = "Player-6929-04C01D09",
+["class"] = "SHAMAN",
 },
 ["completedItemBackup"] = {
 },

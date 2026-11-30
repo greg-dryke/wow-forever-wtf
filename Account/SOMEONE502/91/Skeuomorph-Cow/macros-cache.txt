@@ -1,3 +1,8 @@
+VER 3 0100000000000010 "er" "134400"
+#showtooltip
+/cast Entangling Roots
+/cast Entangling Roots(Rank 1)
+END
 VER 3 010000000000000C "et" "134400"
 #showtooltip
 /cast Entangling Roots
@@ -26,12 +31,25 @@ VER 3 0100000000000009 "mangle" "134400"
 END
 VER 3 0100000000000007 "mf" "134400"
 #showtooltip
-/cast [@mouseover,harm,nodead] Moonfire; Moonfire
+/cast [@mouseover,harm,nodead,noform] Moonfire; Moonfire
+END
+VER 3 010000000000000F "ng" "134400"
+#showtooltip
+/cast Nature's Grasp
+/cast Nature's Grasp(Rank 1)
 END
 VER 3 0100000000000005 "ng" "134400"
 #showtooltip
 /cast Nature's Grasp
 /cast Nature's Grasp(Rank 1)
+END
+VER 3 010000000000000E "rake" "134400"
+#showtooltip
+/cast [stealth] Pounce; Rake
+END
+VER 3 010000000000000D "rav" "134400"
+#showtooltip
+/cast [stealth] Ravage; Shred
 END
 VER 3 0100000000000001 "rg" "134400"
 #showtooltip

@@ -1,0 +1,11 @@
+
+ForeverForgeCharDB = {
+["adoptedLegacy"] = true,
+["fullName"] = "Skeu Elements",
+["mirrorKey"] = "Skeu Elements-",
+["settings"] = {
+},
+["inventoryKey"] = "Skeu Elements-",
+["upgradeStatsMoved"] = true,
+["ledgerGen"] = 1,
+}

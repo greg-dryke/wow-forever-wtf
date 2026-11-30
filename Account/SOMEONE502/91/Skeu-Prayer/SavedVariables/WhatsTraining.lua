@@ -13,8 +13,8 @@ WT_Crafting = {
 ["showReputationRecipes"] = false,
 },
 ["selectedProfessions"] = {
-[333] = true,
 [356] = true,
+[333] = true,
 [171] = true,
 [185] = true,
 },

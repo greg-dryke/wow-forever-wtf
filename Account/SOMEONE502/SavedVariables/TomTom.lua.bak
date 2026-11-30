@@ -2,11 +2,12 @@
 TomTomDB = {
 ["profileKeys"] = {
 ["Skeu Wilds"] = "Default",
-["Skeuomorph Cow"] = "Default",
 ["Banker Macbanks"] = "Default",
-["Banky Macbanks"] = "Default",
-["Skeu Light"] = "Default",
+["Skeuomorph Cow"] = "Default",
 ["Skeu Arcana"] = "Default",
+["Skeu Elements"] = "Default",
+["Skeu Light"] = "Default",
+["Banky Macbanks"] = "Default",
 ["Skeu Prayer"] = "Default",
 },
 ["profiles"] = {
@@ -16,8 +17,8 @@ TomTomDB = {
 "CENTER",
 nil,
 "CENTER",
-0,
-0,
+-469.978515625,
+-112.8962249755859,
 },
 },
 ["block"] = {
@@ -40,11 +41,12 @@ nil,
 TomTomWaypointsM = {
 ["profileKeys"] = {
 ["Skeu Wilds"] = "Skeu Wilds",
-["Skeuomorph Cow"] = "Skeuomorph Cow",
 ["Banker Macbanks"] = "Banker Macbanks",
-["Banky Macbanks"] = "Banky Macbanks",
-["Skeu Light"] = "Skeu Light",
+["Skeuomorph Cow"] = "Skeuomorph Cow",
 ["Skeu Arcana"] = "Skeu Arcana",
+["Skeu Elements"] = "Skeu Elements",
+["Skeu Light"] = "Skeu Light",
+["Banky Macbanks"] = "Banky Macbanks",
 ["Skeu Prayer"] = "Skeu Prayer",
 },
 ["global"] = {
@@ -53,15 +55,17 @@ TomTomWaypointsM = {
 ["profiles"] = {
 ["Skeu Wilds"] = {
 },
-["Skeuomorph Cow"] = {
-},
 ["Banker Macbanks"] = {
 },
-["Banky Macbanks"] = {
+["Skeuomorph Cow"] = {
+},
+["Skeu Arcana"] = {
+},
+["Skeu Elements"] = {
 },
 ["Skeu Light"] = {
 },
-["Skeu Arcana"] = {
+["Banky Macbanks"] = {
 },
 ["Skeu Prayer"] = {
 },

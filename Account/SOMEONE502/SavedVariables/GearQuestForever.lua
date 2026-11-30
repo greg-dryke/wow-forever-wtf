@@ -39,9 +39,9 @@ GearQuestForeverDB = {
 ["preview"] = {
 ["enabled"] = false,
 ["faction"] = "Horde",
-["level"] = 1,
-["class"] = "MAGE",
-["loginCharacterKey"] = "Player-6929-03194940",
+["level"] = 3,
+["class"] = "SHAMAN",
+["loginCharacterKey"] = "Player-6929-04C01D09",
 },
 ["weaponFilter"] = {
 ["play:PALADIN:retribution"] = {
@@ -53,6 +53,8 @@ GearQuestForeverDB = {
 ["play:DRUID:feral"] = {
 },
 ["play:HUNTER:beast_mastery"] = {
+},
+["play:SHAMAN:elemental"] = {
 },
 },
 ["completedItemBackup"] = {

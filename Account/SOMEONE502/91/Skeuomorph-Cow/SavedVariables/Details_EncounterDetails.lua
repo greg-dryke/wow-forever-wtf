@@ -1,7 +1,7 @@
 
 EncounterDetailsDB = {
 ["chartData"] = {
-[20] = {
+[44] = {
 },
 },
 ["encounter_spells"] = {

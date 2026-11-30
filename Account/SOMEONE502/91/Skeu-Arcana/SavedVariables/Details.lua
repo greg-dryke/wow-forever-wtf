@@ -33,9 +33,8 @@ _detalhes_database = {
 ["show_options"] = false,
 ["ignored_cooldowns"] = {
 },
-["cooldowns"] = {
-},
 ["height"] = 18,
+["framme_locked"] = false,
 ["own_frame"] = {
 ["defensive-raid"] = false,
 ["ofensive"] = false,
@@ -43,7 +42,8 @@ _detalhes_database = {
 ["utility"] = false,
 ["defensive-personal"] = false,
 },
-["framme_locked"] = false,
+["cooldowns"] = {
+},
 ["show_conditions"] = {
 ["only_inside_instance"] = true,
 ["only_in_group"] = true,
@@ -61,7 +61,7 @@ _detalhes_database = {
 ["utility"] = false,
 },
 },
-["combat_counter"] = 2,
+["combat_counter"] = 6,
 ["player_stats"] = {
 },
 ["force_font_outline"] = "",
@@ -69,8 +69,13 @@ _detalhes_database = {
 },
 ["arena_data_compressed"] = {
 },
-["ignore_nicktag"] = false,
+["last_day"] = "25",
 ["arena_data_index_selected"] = 1,
+["character_data"] = {
+["logons"] = 3,
+},
+["on_death_menu"] = false,
+["auto_combatlog"] = false,
 ["local_instances_config"] = {
 {
 ["modo"] = 2,
@@ -93,10 +98,10 @@ _detalhes_database = {
 ["attribute"] = 1,
 ["pos"] = {
 ["normal"] = {
-["y"] = 0,
-["x"] = 0,
-["w"] = 309.9998168945313,
-["h"] = 158,
+["y"] = 340.7698364257813,
+["x"] = -866.8293762207031,
+["w"] = 309.9999084472656,
+["h"] = 157.9999084472656,
 },
 ["solo"] = {
 ["y"] = 2,
@@ -106,14 +111,6 @@ _detalhes_database = {
 },
 },
 },
-},
-["on_death_menu"] = false,
-["auto_combatlog"] = false,
-["coach"] = {
-["enabled"] = false,
-["welcome_panel_pos"] = {
-},
-["last_coach_name"] = false,
 },
 ["cached_talents"] = {
 },
@@ -145,13 +142,17 @@ _detalhes_database = {
 ["last_instance_time"] = 0,
 ["active_profile"] = "Skeu-CAMWOW US2 Realm 3 PvE",
 ["last_realversion"] = 172,
+["coach"] = {
+["enabled"] = false,
+["welcome_panel_pos"] = {
+},
+["last_coach_name"] = false,
+},
 ["benchmark_db"] = {
 ["frame"] = {
 },
 },
 ["data_harvested_for_charts"] = {
-},
-["cached_roles"] = {
 },
 ["apocalypes_info"] = {
 },
@@ -165,6 +166,15 @@ _detalhes_database = {
 ["evoker_show_realtimedps"] = false,
 ["inverse_deathlog_mplus"] = false,
 },
+["cached_roles"] = {
+},
+["mythic_plus_log"] = {
+},
+["announce_prepots"] = {
+["enabled"] = false,
+["channel"] = "SELF",
+["reverse"] = false,
+},
 ["mythic_dungeon_currentsaved"] = {
 ["dungeon_name"] = "",
 ["started"] = false,
@@ -176,12 +186,6 @@ _detalhes_database = {
 ["dungeon_zone_id"] = 0,
 ["previous_boss_killed_at"] = 0,
 },
-["mythic_plus_log"] = {
-},
-["nick_tag_cache"] = {
-["nextreset"] = 1795932019,
-["last_version"] = 16,
-},
 ["damage_meter_sessions"] = {
 },
 ["plugin_database"] = {
@@ -189,23 +193,23 @@ _detalhes_database = {
 ["enabled"] = true,
 ["only_my_group"] = false,
 ["animate"] = false,
-["disable_gouge"] = false,
+["updatespeed"] = 1,
 ["hide_pull_bar"] = false,
-["author"] = "Terciob",
+["useclasscolors"] = false,
 ["playercolor"] = {
 1,
 1,
 1,
 },
 ["usefocus"] = false,
-["updatespeed"] = 1,
+["disable_gouge"] = false,
 ["playSound"] = false,
 ["showamount"] = false,
 ["useplayercolor"] = false,
 ["absolute_mode"] = false,
 ["show_party_pets"] = false,
 ["playSoundFile"] = "Details Threat Warning Volume 3",
-["useclasscolors"] = false,
+["author"] = "Terciob",
 },
 ["DETAILS_PLUGIN_COMPARETWO_WINDOW"] = {
 ["enabled"] = true,
@@ -227,13 +231,13 @@ _detalhes_database = {
 ["tank_block_size"] = 150,
 ["bar_height"] = 24,
 ["tank_block_texture"] = "Details Serenity",
-["tank_block_height"] = 40,
 ["tank_block_color"] = {
 0.074509,
 0.035294,
 0.035294,
 0.832845,
 },
+["tank_block_height"] = 40,
 ["tank_block_powerbar_size_height"] = 10,
 ["show_inc_bars"] = true,
 },
@@ -263,29 +267,39 @@ _detalhes_database = {
 ["scale"] = 1,
 ["main_frame_size"] = {
 300.0000610351563,
-499.9998779296875,
+499.9999694824219,
 },
 ["minimap"] = {
 ["minimapPos"] = 160,
 ["radius"] = 160,
 ["hide"] = false,
 },
-["point"] = "CENTER",
+["row_height"] = 20,
 ["arrow_anchor_x"] = 0,
-["y"] = 1.52587890625e-05,
-["row_texture"] = "Details Serenity",
-["square_grow_direction"] = "right",
 ["font_color"] = {
 1,
 1,
 1,
 1,
 },
-["row_height"] = 20,
+["row_texture"] = "Details Serenity",
+["square_grow_direction"] = "right",
+["point"] = "CENTER",
+["main_frame_strata"] = "LOW",
 ["square_amount"] = 5,
 ["enabled"] = false,
 ["arrow_size"] = 10,
-["use_spark"] = true,
+["per_second"] = {
+["enabled"] = false,
+["point"] = "CENTER",
+["scale"] = 1,
+["font_shadow"] = true,
+["y"] = 0,
+["x"] = -0.00018310546875,
+["size"] = 32,
+["update_speed"] = 0.05,
+["attribute_type"] = 1,
+},
 ["row_spacement"] = 21,
 ["main_frame_color"] = {
 0,
@@ -293,50 +307,40 @@ _detalhes_database = {
 0,
 0.2,
 },
-["main_frame_strata"] = "LOW",
+["author"] = "Terciob",
 ["arrow_texture"] = "Interface\\CHATFRAME\\ChatFrameExpandArrow",
+["y"] = -3.0517578125e-05,
+["font_size"] = 10,
+["x"] = -0.000152587890625,
+["font_face"] = "Friz Quadrata TT",
+["square_size"] = 32,
 ["row_color"] = {
 0.1,
 0.1,
 0.1,
 0.4,
 },
-["per_second"] = {
-["enabled"] = false,
-["point"] = "CENTER",
-["scale"] = 1,
-["font_shadow"] = true,
-["y"] = 0.00018310546875,
-["x"] = 0.0001220703125,
-["update_speed"] = 0.05,
-["size"] = 32,
-["attribute_type"] = 1,
-},
-["x"] = -3.0517578125e-05,
-["font_face"] = "Friz Quadrata TT",
-["square_size"] = 32,
-["arrow_anchor_y"] = 0,
-["font_size"] = 10,
+["use_spark"] = true,
 ["main_frame_locked"] = false,
-["author"] = "Terciob",
+["arrow_anchor_y"] = 0,
 },
-},
-["character_data"] = {
-["logons"] = 1,
 },
 ["apocalypse_hashes"] = {
 },
 ["SoloTablesSaved"] = {
 ["Mode"] = 1,
 },
-["last_version"] = "1.60.1 15400",
+["last_version"] = "1.60.1 15410",
 ["combat_id"] = 0,
 ["savedStyles"] = {
 },
-["last_day"] = "13",
 ["announce_firsthit"] = {
 ["enabled"] = true,
 ["channel"] = "SELF",
+},
+["nick_tag_cache"] = {
+["nextreset"] = 1795932019,
+["last_version"] = 16,
 },
 ["announce_deaths"] = {
 ["enabled"] = false,
@@ -372,7 +376,7 @@ _detalhes_database = {
 },
 ["raid_roster"] = {
 },
-["tempo_start"] = 28753.784,
+["tempo_start"] = 793628.557,
 ["last_events_tables"] = {
 },
 ["alternate_power"] = {
@@ -469,19 +473,15 @@ _detalhes_database = {
 ["start_time"] = 0,
 ["TimeData"] = {
 },
-["combat_counter"] = 1,
-},
-["announce_prepots"] = {
-["enabled"] = false,
-["channel"] = "SELF",
-["reverse"] = false,
-},
-["arena_data_headers"] = {
+["combat_counter"] = 5,
 },
 ["announce_damagerecord"] = {
 ["enabled"] = true,
 ["channel"] = "SELF",
 },
+["arena_data_headers"] = {
+},
+["ignore_nicktag"] = false,
 ["announce_cooldowns"] = {
 ["enabled"] = false,
 ["ignored_cooldowns"] = {

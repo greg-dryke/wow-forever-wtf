@@ -29,10 +29,10 @@ WT_Crafting = {
 ["showReputationRecipes"] = false,
 },
 ["selectedProfessions"] = {
-[333] = true,
 [356] = true,
-[171] = true,
+[333] = true,
 [185] = true,
+[171] = true,
 },
 ["selectedSources"] = {
 ["world_object"] = false,

@@ -4,7 +4,7 @@ ItemRackUser = {
 ["LastAudit"] = {
 ["Details"] = {
 },
-["Timestamp"] = "2026-11-14 21:47:06",
+["Timestamp"] = "2026-11-30 14:38:26",
 ["FixedCount"] = 0,
 ["IssuesFound"] = 0,
 },
@@ -23,23 +23,100 @@ ItemRackUser = {
 "ItemRackUser.EventStack was missing. Initialized. (AUTO-FIXED)",
 },
 ["Timestamp"] = "2026-11-05 10:18:31",
-["IssuesFound"] = 1,
 ["FixedCount"] = 1,
+["IssuesFound"] = 1,
 },
 ["Equip20Scale"] = 1,
 ["OptSizeBigger"] = "OFF",
-["Events"] = {
-["Enabled"] = {
+["Sets"] = {
+["~BaseGear"] = {
+["equip"] = {
 },
-["Set"] = {
+["old"] = {
 },
-["ScriptApprovals"] = {
-["Swimming"] = {
-["Type"] = "Script",
-["Script"] = "local set = \"swimcloak\"\nif IsSwimming() and not IsSetEquipped(set) then\n  EquipEventSet(set)\n  if not SwimmingEvent then\n    function SwimmingEvent()\n      if not IsSwimming() then\n        ItemRack.StopTimer(\"SwimmingEvent\")\n        UnequipEventSet()\n      end\n    end\n    ItemRack.CreateTimer(\"SwimmingEvent\",SwimmingEvent,.5,1)\n  end\n  ItemRack.StartTimer(\"SwimmingEvent\")\nend\n--[[Equips a set when swimming and breath gauge appears and unequips soon after you stop swimming.]]",
-["ApprovedBy"] = "interface",
-["Trigger"] = "MIRROR_TIMER_START",
-["Event"] = "Swimming",
+},
+["heals"] = {
+["equip"] = {
+"275010::::::::47:1484::1::1:28:6326:::::",
+"10824::::::::48:1484::11:::::::",
+"7712::::::::43:1484::1::1:28:5247:::::",
+"5107::::::::43:1484:::::::::",
+"6682::::::::43:1484::1::1:28:5246:::::",
+"10771::::::::48:1484::1::1:28:5245:::::",
+"270090::::::::49:1484::11:::::::",
+"9454::::::::43:1484::1::1:28:5242:::::",
+"279860::::::::47:1484::11:::::::",
+"888::::::::43:1484::1::1:28:5237:::::",
+"279845::::::::43:1484::11:::::::",
+"9447::::::::43:1484::1::1:28:5242:::::",
+"273298::::::::43:1484::1::1:28:5240:::::",
+"280766::::::::43:1484::11:::::::",
+"6901::::::::43:1484::1::1:28:5237:::::",
+"7721::::::::47:1484::1::1:28:5247:::::",
+"6803::::::::47:1484::11:::::::",
+"263411::::::::43:1484::11:::::::",
+0,
+},
+["icon"] = 5581315,
+["old"] = {
+},
+},
+["cat"] = {
+["equip"] = {
+"275002::::::::46:1484::1::1:28:6326:::::",
+"277981::::::::46:1484::11:::::::",
+"5964::::::::43:1484::::::::Player-6929-005EE023:",
+"5107::::::::43:1484:::::::::",
+"11193::::::::47:1484::11:::::::",
+"6788::::::::43:1484::11:::::::",
+"9624::::::::43:1484::11:::::::",
+"4109:8483:::::::43:1484::11:::::::",
+"3230:248:::::::43:1484::1::1:28:5249:::::",
+"4107:1887:::::::43:1484::11:::::::",
+"275045::::::::45:1484::11:::::::",
+"273032::::::::43:1484::1::1:28:4512:::::",
+"273840::::::::43:1484::1::1:28:5237:::::",
+"280766::::::::43:1484::11:::::::",
+"271810::::::::43:1484::11:::::::",
+"279480::::::::46:1484::11:::::::",
+[18] = "263411::::::::43:1484::11:::::::",
+[19] = 0,
+},
+["icon"] = 5581315,
+["old"] = {
+},
+},
+["~CombatQueue"] = {
+["equip"] = {
+},
+},
+["tank"] = {
+["equip"] = {
+"275002::::::::46:1484::1::1:28:6326:::::",
+"277981::::::::46:1484::11:::::::",
+"5964::::::::43:1484::::::::Player-6929-005EE023:",
+"5107::::::::43:1484:::::::::",
+"11193::::::::47:1484::11:::::::",
+"6788::::::::43:1484::11:::::::",
+"274962::::::::43:1484::11:::::::",
+"10702:8487:::::::43:1484::11:::::::",
+"3230:248:::::::43:1484::1::1:28:5249:::::",
+"6727:8487:::::::43:1484::11:::::::",
+"275045::::::::45:1484::11:::::::",
+"273032::::::::43:1484::1::1:28:4512:::::",
+"273840::::::::43:1484::1::1:28:5237:::::",
+"280766::::::::43:1484::11:::::::",
+"271810::::::::43:1484::11:::::::",
+"279480::::::::46:1484::11:::::::",
+[18] = "263411::::::::43:1484::11:::::::",
+[19] = 0,
+},
+["icon"] = 5581315,
+["old"] = {
+},
+},
+["~Unequip"] = {
+["equip"] = {
 },
 },
 },
@@ -47,17 +124,69 @@ ItemRackUser = {
 ["OptSizeBiggest"] = "OFF",
 ["Queues"] = {
 },
-["EventStateMigrationVersion"] = 1,
-["BurntQueueItems"] = {
+["EventStateMigrationReport"] = {
+["slotsMigrated"] = 0,
+["source"] = "none",
+["slotsReleasedForMismatch"] = 0,
+["slotsWithoutPrior"] = 0,
+["issues"] = {
+},
+["framesMigrated"] = 0,
+["candidates"] = 0,
+},
+["LegacyEventStateBackup"] = {
+["eventSets"] = {
+},
+["activeEvents"] = {
+},
+["events"] = {
+},
+["capturedFrom"] = "v4.58",
+["eventStack"] = {
+},
+["sets"] = {
+},
 },
 ["QueuesEnabled"] = {
 },
-["EnableEvents"] = "ON",
 ["BreakoutSpacing"] = 4,
+["EventState"] = {
+["revision"] = 6,
+["frames"] = {
+},
+["order"] = {
+},
+["byEvent"] = {
+},
+["schema"] = 1,
+["nextFrameId"] = 4,
+},
 ["Locked"] = "OFF",
-["OptSizeDefault"] = "ON",
-["CharMenuWrapValue"] = 3,
-["SetMenuWrapValue"] = 3,
+["Buttons"] = {
+[15] = {
+["Top"] = 34.65652084350586,
+["MainDock"] = "TOPLEFT",
+["Left"] = 1249.610107421875,
+["MenuDock"] = "BOTTOMLEFT",
+},
+},
+["EventStack"] = {
+},
+["QueueMigrationBackup"] = {
+["globalEnabled"] = {
+},
+["global"] = {
+},
+["sets"] = {
+},
+["capturedAt"] = 1793895511,
+["setsEnabled"] = {
+},
+},
+["EnablePerSetQueues"] = "OFF",
+["EquipTimers"] = {
+},
+["CurrentSet"] = "tank",
 ["QueueMigrationReport"] = {
 ["entriesQuarantined"] = 0,
 ["toVersion"] = 2,
@@ -75,144 +204,33 @@ ItemRackUser = {
 ["queuesCompacted"] = 0,
 ["slotKeysQuarantined"] = 0,
 },
-["EquipTimers"] = {
-},
-["CurrentSet"] = "swimcloak",
+["QuickAccessMenuSide"] = "Saved",
+["EnableQueues"] = "ON",
 ["Hidden"] = {
 "swimcloak",
 },
-["EnableQueues"] = "ON",
-["QuickAccessMenuSide"] = "Saved",
-["EnablePerSetQueues"] = "OFF",
 ["QueueSchemaVersion"] = 2,
-["QueueMigrationBackup"] = {
-["globalEnabled"] = {
+["SetMenuWrapValue"] = 3,
+["CharMenuWrapValue"] = 3,
+["OptSizeDefault"] = "ON",
+["EnableEvents"] = "ON",
+["BurntQueueItems"] = {
 },
-["global"] = {
-},
-["sets"] = {
-},
-["capturedAt"] = 1793895511,
-["setsEnabled"] = {
-},
-},
-["EventStack"] = {
-},
-["Buttons"] = {
-[15] = {
-["Top"] = 34.65651702880859,
-["MainDock"] = "TOPLEFT",
-["Left"] = 1249.609985351563,
-["MenuDock"] = "BOTTOMLEFT",
-},
-},
-["EventState"] = {
-["revision"] = 6,
-["byEvent"] = {
-},
-["order"] = {
-},
-["schema"] = 1,
-["frames"] = {
-},
-["nextFrameId"] = 4,
-},
-["LegacyEventStateBackup"] = {
-["eventSets"] = {
-},
-["activeEvents"] = {
-},
-["events"] = {
-},
-["capturedFrom"] = "v4.58",
-["eventStack"] = {
-},
-["sets"] = {
-},
-},
-["EventStateMigrationReport"] = {
-["slotsMigrated"] = 0,
-["source"] = "none",
-["candidates"] = 0,
-["slotsWithoutPrior"] = 0,
-["issues"] = {
-},
-["framesMigrated"] = 0,
-["slotsReleasedForMismatch"] = 0,
-},
+["EventStateMigrationVersion"] = 1,
 ["MenuScale"] = 0.85,
-["Sets"] = {
-["~BaseGear"] = {
-["equip"] = {
+["Events"] = {
+["Enabled"] = {
 },
-["old"] = {
-},
-},
-["heals"] = {
-["equip"] = {
-0,
-0,
-"3324::::::::28:1484::11:::::::",
-"5107::::::::22:1484:::::::::",
-"5316::::::::28:1484::11:::::::",
-"5275::::::::28:1484::11:::::::",
-"270031::::::::28:1484::11:::::::",
-"273007::::::::28:1484::1::1:28:5244:::::",
-"3230::::::::28:1484::1::1:28:5249:::::",
-"270030::::::::28:1484::11:::::::",
-"6414::::::::28:1484::11:::::::",
-"5351::::::::28:1484::11:::::::",
-nil,
-nil,
-"6629::::::::28:1484::1::1:28:5254:::::",
-"251534::::::::28:1484::11:::::::",
-[18] = "263411::::::::28:1484::11:::::::",
-[19] = 0,
-},
-["icon"] = 5581315,
-["old"] = {
+["ScriptApprovals"] = {
+["Swimming"] = {
+["Type"] = "Script",
+["Script"] = "local set = \"swimcloak\"\nif IsSwimming() and not IsSetEquipped(set) then\n  EquipEventSet(set)\n  if not SwimmingEvent then\n    function SwimmingEvent()\n      if not IsSwimming() then\n        ItemRack.StopTimer(\"SwimmingEvent\")\n        UnequipEventSet()\n      end\n    end\n    ItemRack.CreateTimer(\"SwimmingEvent\",SwimmingEvent,.5,1)\n  end\n  ItemRack.StartTimer(\"SwimmingEvent\")\nend\n--[[Equips a set when swimming and breath gauge appears and unequips soon after you stop swimming.]]",
+["ApprovedBy"] = "interface",
+["Trigger"] = "MIRROR_TIMER_START",
+["Event"] = "Swimming",
 },
 },
-["swimcloak"] = {
-["equip"] = {
-[15] = "273084::::::::22:1484::1::1:28:5254:::::",
-},
-["icon"] = 5581315,
-["old"] = {
-},
-},
-["feral"] = {
-["equip"] = {
-0,
-0,
-"5404::::::::22:1484::1::1:28:5254:::::",
-"5107::::::::22:1484:::::::::",
-"270043::::::::28:1484::11:::::::",
-"16659::::::::28:1484::11:::::::",
-"5327::::::::22:1484::11:::::::",
-"11853::::::::22:1484::11:::::::",
-"3230::::::::28:1484::1::1:28:5249:::::",
-"270008::::::::22:1484::11:::::::",
-"6414::::::::28:1484::11:::::::",
-"5351::::::::28:1484::11:::::::",
-nil,
-nil,
-"14724::::::::22:1484::1::1:28:5244:::::",
-"270018::::::::28:1484::11:::::::",
-[18] = "263411::::::::28:1484::11:::::::",
-[19] = 0,
-},
-["icon"] = 5581315,
-["old"] = {
-},
-},
-["~CombatQueue"] = {
-["equip"] = {
-},
-},
-["~Unequip"] = {
-["equip"] = {
-},
+["Set"] = {
 },
 },
 }

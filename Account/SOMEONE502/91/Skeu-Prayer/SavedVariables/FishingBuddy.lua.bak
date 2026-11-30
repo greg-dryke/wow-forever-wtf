@@ -6,7 +6,7 @@ FishingBuddy_Player = {
 },
 ["Settings"] = {
 ["SpecialBobbers"] = -1,
-["TotalTimeFishing"] = 1,
+["TotalTimeFishing"] = 470.5589999999938,
 },
 ["WasWearing"] = {
 },
