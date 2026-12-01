@@ -1,3 +1,7 @@
 
 BlizzardStopwatchOptions = {
+["position"] = {
+["y"] = 975.613525390625,
+["x"] = 1876.498901367188,
+},
 }

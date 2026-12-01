@@ -20,25 +20,25 @@ DataStore_Talents_Specializations = {
 }
 DataStore_Talents_SpecializationInfos = {
 ["Roles"] = {
-["Set"] = {
-["DAMAGER"] = 1,
-},
-["Count"] = 1,
 ["List"] = {
 "DAMAGER",
 },
+["Count"] = 1,
+["Set"] = {
+["DAMAGER"] = 1,
+},
 },
 ["Names"] = {
-["Set"] = {
-["Druid"] = 1,
-["Shaman"] = 3,
-["Hunter"] = 2,
-},
-["Count"] = 3,
 ["List"] = {
 "Druid",
 "Hunter",
 "Shaman",
+},
+["Count"] = 3,
+["Set"] = {
+["Druid"] = 1,
+["Shaman"] = 3,
+["Hunter"] = 2,
 },
 },
 }

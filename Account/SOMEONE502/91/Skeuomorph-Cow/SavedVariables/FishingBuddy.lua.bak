@@ -6,8 +6,8 @@ FishingBuddy_Player = {
 },
 ["Settings"] = {
 ["TotalTimeFishing"] = 70008.07400000075,
-["OutfitManager"] = "OutfitDisplayFrame",
 ["SpecialBobbers"] = -1,
+["OutfitManager"] = "OutfitDisplayFrame",
 },
 ["WasWearing"] = {
 },
@@ -19,11 +19,11 @@ FishingBuddy_Player = {
 ["grp_x"] = 343.6924438476563,
 ["solo_scale"] = 1,
 ["raid_point"] = "BOTTOM",
-["raid_scale"] = 1,
+["raid_x"] = 343.6925048828125,
 ["grp_scale"] = 1,
 ["grp_y"] = 271.0054016113281,
 ["raid_y"] = 271.0054016113281,
-["raid_x"] = 343.6925048828125,
+["raid_scale"] = 1,
 },
 ["Version"] = 1190400,
 }
