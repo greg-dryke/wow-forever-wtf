@@ -3781,7 +3781,8 @@ PlaterDB = {
 ["saved_cvars_last_change"] = {
 ["SoftTargetInteract"] = "...dOns/Blizzard_SettingsDefinitions_Frame/Controls.lua:78",
 ["nameplateShowEnemies"] = "[C]: in function 'SetCVar'\n[Interface/AddOns/Blizzard_SharedXMLBase/CvarUtil.lua]:98: in function 'SetValue'\n[Interface/AddOns/Blizzard_Settings_Shared/Blizzard_Setting.lua]:286: in function 'SetValueDerived'\n[Interface/AddOns/Blizzard_Settings_Shared/Blizzard_Setting.lua]:132: in function 'ApplyValue'\n[Interface/AddOns/Blizzard_Settings_Shared/Blizzard_Setting.lua]:108: in function 'SetValue'\n[Interface/AddOns/Blizzard_Settings_Shared/Blizzard_Settings.lua]:229: in function 'SetValue'\n[ALLNAMEPLATES]:4: in function <[string \"ALLNAMEPLATES\"]:1>\n",
-["nameplateShowFriendlyPlayers"] = "[C]: in function 'SetCVar'\n[Interface/AddOns/Blizzard_SharedXMLBase/CvarUtil.lua]:98: in function 'SetValue'\n[Interface/AddOns/Blizzard_Settings_Shared/Blizzard_Setting.lua]:286: in function 'SetValueDerived'\n[Interface/AddOns/Blizzard_Settings_Shared/Blizzard_Setting.lua]:132: in function 'ApplyValue'\n[Interface/AddOns/Blizzard_Settings_Shared/Blizzard_Setting.lua]:108: in function 'SetValue'\n[Interface/AddOns/Blizzard_Settings_Shared/Blizzard_Settings.lua]:229: in function 'SetValue'\n[ALLNAMEPLATES]:5: in function <[string \"ALLNAMEPLATES\"]:1>\n",
+["nameplateShowFriendlyPlayers"] = "Interface/AddOns/LayerSwap/LayerSwap.lua:4485",
+["nameplateShowFriendlyNPCs"] = "Interface/AddOns/LayerSwap/LayerSwap.lua:2632",
 },
 ["expansion_triggerwipe"] = {
 [0] = true,
@@ -3805,12 +3806,12 @@ PlaterDB = {
 ["Desc"] = "Player an animation when the cast start. Start a timer when the cast finishes. Set the time in the options.",
 ["NpcNames"] = {
 },
+["Name"] = "Cast - Alert + Timer [P]",
 ["SpellIds"] = {
 350421,
 355787,
 348513,
 },
-["Name"] = "Cast - Alert + Timer [P]",
 ["PlaterCore"] = 1,
 ["version"] = -1,
 ["Options"] = {
@@ -4000,8 +4001,9 @@ PlaterDB = {
 ["SoftTargetInteract"] = "3",
 ["nameplateShowEnemies"] = "1",
 ["nameplateShowFriendlyPlayers"] = "1",
+["nameplateShowFriendlyNPCs"] = "0",
 },
-["login_counter"] = 585,
+["login_counter"] = 591,
 ["plate_config"] = {
 ["global_health_height"] = 12,
 ["global_health_width"] = 112,
@@ -4805,6 +4807,12 @@ PlaterLanguage = {
 }
 PlaterLogs = {
 ["_general_logs"] = {
+"2026-12-02 11:58:16 | INIT | Plater-v664-2-g4fa6825-Forever | Framework v783 | 1.60.1 | enUS | Skeuomorph",
+"2026-12-02 10:47:50 | INIT | Plater-v664-2-g4fa6825-Forever | Framework v783 | 1.60.1 | enUS | Skeuomorph",
+"2026-12-02 09:49:44 | INIT | Plater-v664-2-g4fa6825-Forever | Framework v783 | 1.60.1 | enUS | Skeuomorph",
+"2026-12-02 09:42:03 | INIT | Plater-v664-2-g4fa6825-Forever | Framework v783 | 1.60.1 | enUS | Skeuomorph",
+"2026-12-02 08:17:31 | INIT | Plater-v664-2-g4fa6825-Forever | Framework v783 | 1.60.1 | enUS | Skeuomorph",
+"2026-12-02 07:49:29 | INIT | Plater-v664-2-g4fa6825-Forever | Framework v783 | 1.60.1 | enUS | Skeuomorph",
 "2026-12-02 01:25:35 | INIT | Plater-v664-2-g4fa6825-Forever | Framework v783 | 1.60.1 | enUS | Skeuomorph",
 "2026-12-02 00:34:21 | INIT | Plater-v664-2-g4fa6825-Forever | Framework v783 | 1.60.1 | enUS | Skeuomorph",
 "2026-12-02 00:32:40 | INIT | Plater-v664-2-g4fa6825-Forever | Framework v781 | 1.60.1 | enUS | Banker",
@@ -4818,12 +4826,6 @@ PlaterLogs = {
 "2026-11-30 13:48:18 | INIT | Plater-v664-2-g4fa6825-Forever | Framework v783 | 1.60.1 | enUS | Skeuomorph",
 "2026-11-30 12:22:24 | INIT | Plater-v664-2-g4fa6825-Forever | Framework v783 | 1.60.1 | enUS | Skeuomorph",
 "2026-11-30 11:08:35 | INIT | Plater-v664-2-g4fa6825-Forever | Framework v783 | 1.60.1 | enUS | Skeuomorph",
-"2026-11-30 02:19:32 | INIT | Plater-v664-2-g4fa6825-Forever | Framework v781 | 1.60.1 | enUS | Banker",
-"2026-11-29 23:46:57 | INIT | Plater-v664-2-g4fa6825-Forever | Framework v783 | 1.60.1 | enUS | Skeuomorph",
-"2026-11-29 22:37:07 | INIT | Plater-v664-2-g4fa6825-Forever | Framework v783 | 1.60.1 | enUS | Skeuomorph",
-"2026-11-29 22:35:22 | INIT | Plater-v664-2-g4fa6825-Forever | Framework v781 | 1.60.1 | enUS | Banker",
-"2026-11-29 22:34:35 | INIT | Plater-v664-2-g4fa6825-Forever | Framework v783 | 1.60.1 | enUS | Skeuomorph",
-"2026-11-29 22:29:56 | INIT | Plater-v664-2-g4fa6825-Forever | Framework v781 | 1.60.1 | enUS | Banker",
 },
 ["_error_logs"] = {
 },

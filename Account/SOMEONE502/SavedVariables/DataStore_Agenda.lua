@@ -1,7 +1,7 @@
 
 DataStore_Agenda_Characters = {
 {
-["lastUpdate"] = 1796196340,
+["lastUpdate"] = 1796241500,
 },
 {
 ["lastUpdate"] = 1796193163,

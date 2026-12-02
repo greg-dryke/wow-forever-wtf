@@ -19,7 +19,6 @@ ItemRackSettings = {
 ["minimap"] = {
 ["minimapPos"] = 244.0521097554431,
 ["hide"] = false,
-["lock"] = true,
 },
 ["TinyTooltipsQuickAccess"] = "OFF",
 ["LeftSlotsGoRightDefaultSet"] = true,
@@ -31,7 +30,7 @@ ItemRackSettings = {
 ["AlwaysCompareBreakoutItems"] = "OFF",
 ["CooldownCount"] = "OFF",
 ["NotifyChatAlso"] = "OFF",
-["HideArena"] = "OFF",
+["DisableAltClick"] = "OFF",
 ["LeftSlotsGoRight"] = "ON",
 ["MinimapMenuDir"] = "Auto",
 ["TooltipFollow"] = "OFF",
@@ -43,7 +42,7 @@ ItemRackSettings = {
 ["ShowHotKeys"] = "OFF",
 ["EquipOnSetPick"] = "OFF",
 ["LargeNumbers"] = "OFF",
-["DisableAltClick"] = "OFF",
+["HideArena"] = "OFF",
 ["AllowEmpty"] = "ON",
 }
 ItemRackItems = nil

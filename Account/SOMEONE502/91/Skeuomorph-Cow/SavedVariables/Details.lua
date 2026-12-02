@@ -33,7 +33,7 @@ _detalhes_database = {
 },
 ["raid_roster"] = {
 },
-["CombatStartedAt"] = 1399168.777,
+["CombatStartedAt"] = 504316.559,
 ["overall_added"] = true,
 ["last_events_tables"] = {
 },
@@ -103,8 +103,8 @@ _detalhes_database = {
 ["enemy"] = "Unknown",
 ["trinketProcs"] = {
 },
-["TotalElapsedCombatTime"] = 40.26699999999255,
-["CombatEndedAt"] = 1399209.044,
+["TotalElapsedCombatTime"] = 19.40799999999581,
+["CombatEndedAt"] = 504335.967,
 ["aura_timeline"] = {
 },
 ["compressed_charts"] = {
@@ -211,382 +211,51 @@ _detalhes_database = {
 },
 ["arena_data_compressed"] = {
 },
-["damage_meter_sessions"] = {
-nil,
-nil,
-{
-["playerCasts"] = {
-},
-["endUnixTime"] = 1796196680,
-["sessionId"] = 3,
-["added"] = false,
-["playerAuras"] = {
-},
-["endDate"] = "01:31:20",
-["startUnixTime"] = 1796196555,
-["endTime"] = 1397502.699,
-["sessionName"] = "Vilebranch Aman'zasi Guard",
-["startDate"] = "01:29:15",
-["startTime"] = 1397377.152,
-["alreadyAdded"] = false,
-["detailsId"] = "Vilebranch Aman'zasi Guard3",
-},
-{
-["playerCasts"] = {
-},
-["endUnixTime"] = 1796196926,
-["sessionId"] = 4,
-["added"] = false,
-["playerAuras"] = {
-},
-["endDate"] = "01:35:26",
-["startUnixTime"] = 1796196859,
-["endTime"] = 1397748.424,
-["sessionName"] = "Vilebranch Raiding Wolf",
-["startDate"] = "01:34:19",
-["startTime"] = 1397681.764,
-["alreadyAdded"] = false,
-["detailsId"] = "Vilebranch Raiding Wolf4",
-},
-{
-["playerCasts"] = {
-},
-["endUnixTime"] = 1796197078,
-["sessionId"] = 5,
-["added"] = false,
-["playerAuras"] = {
-},
-["endDate"] = "01:37:58",
-["startUnixTime"] = 1796197042,
-["endTime"] = 1397900.599,
-["sessionName"] = "Vilebranch Shadow Hunter",
-["startDate"] = "01:37:22",
-["startTime"] = 1397864.019,
-["alreadyAdded"] = false,
-["detailsId"] = "Vilebranch Shadow Hunter5",
-},
-{
-["playerCasts"] = {
-},
-["endUnixTime"] = 1796197199,
-["sessionId"] = 6,
-["added"] = false,
-["playerAuras"] = {
-},
-["endDate"] = "01:39:59",
-["startUnixTime"] = 1796197130,
-["endTime"] = 1398021.299,
-["sessionName"] = "Vilebranch Shadow Hunter",
-["startDate"] = "01:38:50",
-["startTime"] = 1397952.493,
-["alreadyAdded"] = false,
-["detailsId"] = "Vilebranch Shadow Hunter6",
-},
-{
-["playerCasts"] = {
-},
-["endUnixTime"] = 1796197331,
-["sessionId"] = 7,
-["added"] = false,
-["playerAuras"] = {
-},
-["endDate"] = "01:42:11",
-["startUnixTime"] = 1796197298,
-["endTime"] = 1398152.886,
-["sessionName"] = "Vilebranch Berserker",
-["startDate"] = "01:41:38",
-["startTime"] = 1398119.975,
-["alreadyAdded"] = false,
-["detailsId"] = "Vilebranch Berserker7",
-},
-{
-["playerCasts"] = {
-},
-["endUnixTime"] = 1796197499,
-["sessionId"] = 8,
-["added"] = false,
-["playerAuras"] = {
-},
-["endDate"] = "01:44:59",
-["startUnixTime"] = 1796197421,
-["endTime"] = 1398321.111,
-["sessionName"] = "Vilebranch Berserker",
-["startDate"] = "01:43:41",
-["startTime"] = 1398243.435,
-["alreadyAdded"] = false,
-["detailsId"] = "Vilebranch Berserker8",
-},
-{
-["playerCasts"] = {
-},
-["endUnixTime"] = 1796197568,
-["sessionId"] = 9,
-["added"] = false,
-["playerAuras"] = {
-},
-["endDate"] = "01:46:08",
-["startUnixTime"] = 1796197536,
-["endTime"] = 1398390.541,
-["sessionName"] = "Vilebranch Berserker",
-["startDate"] = "01:45:36",
-["startTime"] = 1398358.575,
-["alreadyAdded"] = false,
-["detailsId"] = "Vilebranch Berserker9",
-},
-{
-["playerCasts"] = {
-},
-["endUnixTime"] = 1796197597,
-["sessionId"] = 10,
-["added"] = false,
-["playerAuras"] = {
-},
-["endDate"] = "01:46:37",
-["startUnixTime"] = 1796197583,
-["endTime"] = 1398418.96,
-["sessionName"] = "Silvermane Stalker",
-["startDate"] = "01:46:23",
-["startTime"] = 1398404.961,
-["alreadyAdded"] = false,
-["detailsId"] = "Silvermane Stalker10",
-},
-{
-["playerCasts"] = {
-},
-["endUnixTime"] = 1796197661,
-["sessionId"] = 11,
-["added"] = false,
-["playerAuras"] = {
-},
-["endDate"] = "01:47:41",
-["startUnixTime"] = 1796197615,
-["endTime"] = 1398483.072,
-["sessionName"] = "Silvermane Stalker",
-["startDate"] = "01:46:55",
-["startTime"] = 1398437.305,
-["alreadyAdded"] = false,
-["detailsId"] = "Silvermane Stalker11",
-},
-{
-["playerCasts"] = {
-},
-["endUnixTime"] = 1796197710,
-["sessionId"] = 12,
-["added"] = false,
-["playerAuras"] = {
-},
-["endDate"] = "01:48:30",
-["startUnixTime"] = 1796197697,
-["endTime"] = 1398532.099,
-["sessionName"] = "Silvermane Stalker",
-["startDate"] = "01:48:17",
-["startTime"] = 1398519.638,
-["alreadyAdded"] = false,
-["detailsId"] = "Silvermane Stalker12",
-},
-{
-["playerCasts"] = {
-},
-["endUnixTime"] = 1796197750,
-["sessionId"] = 13,
-["added"] = false,
-["playerAuras"] = {
-},
-["endDate"] = "01:49:10",
-["startUnixTime"] = 1796197734,
-["endTime"] = 1398572.037,
-["sessionName"] = "Savage Owlbeast",
-["startDate"] = "01:48:54",
-["startTime"] = 1398556.456,
-["alreadyAdded"] = false,
-["detailsId"] = "Savage Owlbeast13",
-},
-{
-["playerCasts"] = {
-},
-["endUnixTime"] = 1796197784,
-["sessionId"] = 14,
-["added"] = false,
-["playerAuras"] = {
-},
-["endDate"] = "01:49:44",
-["startUnixTime"] = 1796197773,
-["endTime"] = 1398606.132,
-["sessionName"] = "Savage Owlbeast",
-["startDate"] = "01:49:33",
-["startTime"] = 1398594.955,
-["alreadyAdded"] = false,
-["detailsId"] = "Savage Owlbeast14",
-},
-{
-["playerCasts"] = {
-},
-["endUnixTime"] = 1796197854,
-["sessionId"] = 15,
-["added"] = false,
-["playerAuras"] = {
-},
-["endDate"] = "01:50:54",
-["startUnixTime"] = 1796197843,
-["endTime"] = 1398676.213,
-["sessionName"] = "Savage Owlbeast",
-["startDate"] = "01:50:43",
-["startTime"] = 1398665.252,
-["alreadyAdded"] = false,
-["detailsId"] = "Savage Owlbeast15",
-},
-{
-["playerCasts"] = {
-},
-["endUnixTime"] = 1796197900,
-["sessionId"] = 16,
-["added"] = false,
-["playerAuras"] = {
-},
-["endDate"] = "01:51:40",
-["startUnixTime"] = 1796197886,
-["endTime"] = 1398722.414,
-["sessionName"] = "Green Sludge",
-["startDate"] = "01:51:26",
-["startTime"] = 1398708.263,
-["alreadyAdded"] = false,
-["detailsId"] = "Green Sludge16",
-},
-{
-["playerCasts"] = {
-},
-["endUnixTime"] = 1796198017,
-["sessionId"] = 17,
-["added"] = false,
-["playerAuras"] = {
-},
-["endDate"] = "01:53:37",
-["startUnixTime"] = 1796198003,
-["endTime"] = 1398839.689,
-["sessionName"] = "Silvermane Howler",
-["startDate"] = "01:53:23",
-["startTime"] = 1398825.2,
-["alreadyAdded"] = false,
-["detailsId"] = "Silvermane Howler17",
-},
-{
-["playerCasts"] = {
-},
-["endUnixTime"] = 1796198054,
-["sessionId"] = 18,
-["added"] = false,
-["playerAuras"] = {
-},
-["endDate"] = "01:54:14",
-["startUnixTime"] = 1796198028,
-["endTime"] = 1398876.574,
-["sessionName"] = "Silvermane Howler",
-["startDate"] = "01:53:48",
-["startTime"] = 1398850.47,
-["alreadyAdded"] = false,
-["detailsId"] = "Silvermane Howler18",
-},
-{
-["playerCasts"] = {
-},
-["endUnixTime"] = 1796198180,
-["sessionId"] = 19,
-["added"] = false,
-["playerAuras"] = {
-},
-["endDate"] = "01:56:20",
-["startUnixTime"] = 1796198172,
-["endTime"] = 1399002.004,
-["sessionName"] = "Silvermane Howler",
-["startDate"] = "01:56:12",
-["startTime"] = 1398994.706,
-["alreadyAdded"] = false,
-["detailsId"] = "Silvermane Howler19",
-},
-{
-["playerCasts"] = {
-},
-["endUnixTime"] = 1796198204,
-["sessionId"] = 20,
-["added"] = false,
-["playerAuras"] = {
-},
-["endDate"] = "01:56:44",
-["startUnixTime"] = 1796198196,
-["endTime"] = 1399026.378,
-["sessionName"] = "Silvermane Howler",
-["startDate"] = "01:56:36",
-["startTime"] = 1399017.857,
-["alreadyAdded"] = false,
-["detailsId"] = "Silvermane Howler20",
-},
-{
-["playerCasts"] = {
-},
-["endUnixTime"] = 1796198244,
-["sessionId"] = 21,
-["added"] = false,
-["playerAuras"] = {
-},
-["endDate"] = "01:57:24",
-["startUnixTime"] = 1796198228,
-["endTime"] = 1399066.008,
-["sessionName"] = "Silvermane Howler",
-["startDate"] = "01:57:08",
-["startTime"] = 1399050.127,
-["alreadyAdded"] = false,
-["detailsId"] = "Silvermane Howler21",
-},
-{
-["playerCasts"] = {
-},
-["endUnixTime"] = 1796198297,
-["sessionId"] = 22,
-["added"] = false,
-["playerAuras"] = {
-},
-["endDate"] = "01:58:17",
-["startUnixTime"] = 1796198260,
-["endTime"] = 1399119.478,
-["sessionName"] = "Silvermane Howler",
-["startDate"] = "01:57:40",
-["startTime"] = 1399082.426,
-["alreadyAdded"] = false,
-["detailsId"] = "Silvermane Howler22",
-},
-{
-["playerCasts"] = {
-},
-["endUnixTime"] = 1796198387,
-["sessionId"] = 23,
-["added"] = false,
-["playerAuras"] = {
-},
-["endDate"] = "01:59:47",
-["startUnixTime"] = 1796198351,
-["endTime"] = 1399209.351,
-["sessionName"] = "Silvermane Howler",
-["startDate"] = "01:59:11",
-["startTime"] = 1399173.489,
-["alreadyAdded"] = false,
-["detailsId"] = "Silvermane Howler23",
-},
-},
+["last_day"] = "02",
 ["arena_data_index_selected"] = 1,
-["character_data"] = {
-["logons"] = 185,
+["damage_meter_sessions"] = {
 },
-["on_death_menu"] = false,
+["local_instances_config"] = {
+{
+["modo"] = 2,
+["sub_attribute"] = 1,
+["horizontalSnap"] = false,
+["verticalSnap"] = false,
+["isLocked"] = false,
+["is_open"] = true,
+["sub_atributo_last"] = {
+1,
+1,
+1,
+3,
+1,
+},
+["snap"] = {
+},
+["segment"] = 0,
+["mode"] = 2,
+["attribute"] = 1,
+["pos"] = {
+["normal"] = {
+["y"] = 68.7750244140625,
+["x"] = -940.8959808349609,
+["w"] = 343.1159973144531,
+["h"] = 158.0001373291016,
+},
+["solo"] = {
+["y"] = 2,
+["x"] = 1,
+["w"] = 300,
+["h"] = 200,
+},
+},
+},
+},
 ["announce_damagerecord"] = {
 ["enabled"] = true,
 ["channel"] = "SELF",
 },
-["coach"] = {
-["enabled"] = false,
-["welcome_panel_pos"] = {
-},
-["last_coach_name"] = false,
-},
+["on_death_menu"] = false,
 ["cached_talents"] = {
 },
 ["last_instance_id"] = 209,
@@ -620,38 +289,21 @@ nil,
 ["reverse"] = false,
 },
 ["active_profile"] = "Skeuomorph-CAMWOW US2 Realm 3 PvE",
+["mythic_dungeon_currentsaved"] = {
+["dungeon_name"] = "",
+["started"] = false,
+["segment_id"] = 0,
+["ej_id"] = 0,
+["started_at"] = 0,
+["run_id"] = 0,
+["level"] = 0,
+["dungeon_zone_id"] = 0,
+["previous_boss_killed_at"] = 0,
+},
 ["last_realversion"] = 172,
-["last_instance_time"] = 1796020230,
-["benchmark_db"] = {
-["frame"] = {
-},
-},
-["nick_tag_cache"] = {
-["last_version"] = 16,
-["nextreset"] = 1796494092,
-["Mega Pionzor"] = {
-"Mega",
-"",
-{
-0,
-1,
-0,
-1,
-},
-"",
-{
-0,
-1,
-0,
-1,
-},
-{
-1,
-1,
-1,
-},
-1,
-},
+["ignore_nicktag"] = false,
+["character_data"] = {
+["logons"] = 191,
 },
 ["apocalypes_info"] = {
 },
@@ -665,48 +317,8 @@ nil,
 ["evoker_show_realtimedps"] = false,
 ["inverse_deathlog_mplus"] = false,
 },
-["announce_firsthit"] = {
-["enabled"] = true,
-["channel"] = "SELF",
-},
-["mythic_plus_log"] = {
-},
-["last_day"] = "02",
-["ignore_nicktag"] = false,
-["local_instances_config"] = {
-{
-["modo"] = 2,
-["sub_attribute"] = 1,
-["horizontalSnap"] = false,
-["verticalSnap"] = false,
-["isLocked"] = false,
-["is_open"] = true,
-["sub_atributo_last"] = {
-1,
-1,
-1,
-3,
-1,
-},
-["snap"] = {
-},
-["segment"] = 0,
-["mode"] = 2,
-["attribute"] = 1,
-["pos"] = {
-["normal"] = {
-["y"] = 68.7747802734375,
-["x"] = -941.1856689453125,
-["w"] = 343.115966796875,
-["h"] = 158.0000915527344,
-},
-["solo"] = {
-["y"] = 2,
-["x"] = 1,
-["w"] = 300,
-["h"] = 200,
-},
-},
+["benchmark_db"] = {
+["frame"] = {
 },
 },
 ["plugin_database"] = {
@@ -714,23 +326,23 @@ nil,
 ["enabled"] = true,
 ["only_my_group"] = false,
 ["animate"] = false,
-["disable_gouge"] = false,
+["updatespeed"] = 1,
 ["hide_pull_bar"] = false,
-["author"] = "Terciob",
+["useclasscolors"] = false,
 ["playercolor"] = {
 1,
 1,
 1,
 },
 ["usefocus"] = false,
-["updatespeed"] = 1,
+["disable_gouge"] = false,
 ["playSound"] = false,
 ["showamount"] = false,
 ["useplayercolor"] = false,
 ["absolute_mode"] = false,
 ["show_party_pets"] = false,
 ["playSoundFile"] = "Details Threat Warning Volume 3",
-["useclasscolors"] = false,
+["author"] = "Terciob",
 },
 ["DETAILS_PLUGIN_COMPARETWO_WINDOW"] = {
 ["enabled"] = true,
@@ -786,7 +398,10 @@ nil,
 0.5,
 },
 ["scale"] = 1,
-["arrow_anchor_y"] = 0,
+["main_frame_size"] = {
+300.0000610351563,
+499.9999694824219,
+},
 ["minimap"] = {
 ["minimapPos"] = 160,
 ["radius"] = 160,
@@ -807,7 +422,7 @@ nil,
 ["square_amount"] = 5,
 ["enabled"] = false,
 ["arrow_size"] = 10,
-["y"] = -3.0517578125e-05,
+["use_spark"] = true,
 ["row_spacement"] = 21,
 ["main_frame_color"] = {
 0,
@@ -815,14 +430,13 @@ nil,
 0,
 0.2,
 },
-["row_color"] = {
-0.1,
-0.1,
-0.1,
-0.4,
-},
+["author"] = "Terciob",
 ["arrow_texture"] = "Interface\\CHATFRAME\\ChatFrameExpandArrow",
-["use_spark"] = true,
+["font_size"] = 10,
+["y"] = -3.0517578125e-05,
+["x"] = -0.000152587890625,
+["font_face"] = "Friz Quadrata TT",
+["square_size"] = 32,
 ["per_second"] = {
 ["enabled"] = false,
 ["point"] = "CENTER",
@@ -834,17 +448,49 @@ nil,
 ["update_speed"] = 0.05,
 ["attribute_type"] = 1,
 },
-["x"] = -0.000152587890625,
-["font_face"] = "Friz Quadrata TT",
-["square_size"] = 32,
-["font_size"] = 10,
-["author"] = "Terciob",
+["row_color"] = {
+0.1,
+0.1,
+0.1,
+0.4,
+},
 ["main_frame_locked"] = false,
-["main_frame_size"] = {
-300.0000610351563,
-499.9999694824219,
+["arrow_anchor_y"] = 0,
 },
 },
+["damage_meter_session_info"] = {
+},
+["last_instance_time"] = 1796020230,
+["nick_tag_cache"] = {
+["last_version"] = 16,
+["nextreset"] = 1796494092,
+["Mega Pionzor"] = {
+"Mega",
+"",
+{
+0,
+1,
+0,
+1,
+},
+"",
+{
+0,
+1,
+0,
+1,
+},
+{
+1,
+1,
+1,
+},
+1,
+},
+},
+["announce_firsthit"] = {
+["enabled"] = true,
+["channel"] = "SELF",
 },
 ["apocalypse_hashes"] = {
 ["Warsong Gulch"] = {
@@ -875,18 +521,9 @@ nil,
 ["combat_id"] = 0,
 ["savedStyles"] = {
 },
-["data_harvested_for_charts"] = {
+["mythic_plus_log"] = {
 },
-["mythic_dungeon_currentsaved"] = {
-["dungeon_name"] = "",
-["started"] = false,
-["segment_id"] = 0,
-["ej_id"] = 0,
-["started_at"] = 0,
-["run_id"] = 0,
-["level"] = 0,
-["dungeon_zone_id"] = 0,
-["previous_boss_killed_at"] = 0,
+["cached_roles"] = {
 },
 ["announce_deaths"] = {
 ["enabled"] = false,
@@ -928,7 +565,9 @@ nil,
 },
 ["bossTimers"] = {
 },
-["combat_counter"] = 45,
+["cleu_events"] = {
+["n"] = 1,
+},
 ["playerTalents"] = {
 },
 ["totals"] = {
@@ -978,9 +617,6 @@ nil,
 ["is_challenge"] = false,
 ["spells_cast_timeline"] = {
 },
-["cleu_events"] = {
-["n"] = 1,
-},
 ["totals_grupo"] = {
 0,
 0,
@@ -1002,6 +638,7 @@ nil,
 ["dead"] = 0,
 },
 },
+["combat_counter"] = 45,
 ["PhaseData"] = {
 {
 1,
@@ -1016,21 +653,25 @@ nil,
 ["damage"] = {
 },
 },
-["frags"] = {
+["segments_added"] = {
 },
 ["start_time"] = 0,
 ["TimeData"] = {
 ["Raid Damage Done"] = {
 },
 },
-["segments_added"] = {
+["frags"] = {
 },
 },
-["cached_roles"] = {
+["coach"] = {
+["enabled"] = false,
+["welcome_panel_pos"] = {
+},
+["last_coach_name"] = false,
 },
 ["arena_data_headers"] = {
 },
-["damage_meter_session_info"] = {
+["data_harvested_for_charts"] = {
 },
 ["announce_cooldowns"] = {
 ["enabled"] = false,

@@ -20,6 +20,13 @@ X: -2
 Y: -98
 W: 920
 H: 600
+Frame: ItemRackMenuFrame
+FrameLevel: 9
+Anchor: RIGHT
+X: -176
+Y: 256
+W: 64
+H: 64
 Frame: RARESCANNER_BUTTON
 FrameLevel: 200
 Anchor: BOTTOM
@@ -27,10 +34,3 @@ X: 0
 Y: 128
 W: 200
 H: 50
-Frame: ItemRackMenuFrame
-FrameLevel: 102
-Anchor: LEFT
-X: 464
-Y: 63
-W: 172
-H: 132

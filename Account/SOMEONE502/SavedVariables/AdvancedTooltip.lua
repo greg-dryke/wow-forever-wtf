@@ -4,7 +4,7 @@ AdvancedTooltipDB = {
 ["non_disenchantables"] = {
 ["3385"] = true,
 ["118:10:0"] = true,
-["118"] = true,
+["10939"] = true,
 ["5997:10:0"] = true,
 ["10938"] = true,
 ["5997"] = true,
@@ -15,25 +15,25 @@ AdvancedTooltipDB = {
 ["12223:10:0"] = true,
 ["2672"] = true,
 ["3238"] = true,
-["10940:10:0"] = true,
+["10940"] = true,
 ["17034"] = true,
 ["278242"] = true,
-["10939"] = true,
+["118"] = true,
 ["3385:10:0"] = true,
-["3017"] = true,
+["10938:10:0"] = true,
 ["11287:10:0"] = true,
 ["2589:10:0"] = true,
 ["11287"] = true,
 ["12223"] = true,
-["10939:10:0"] = true,
+["6218:10:0"] = true,
 ["278242:10:0"] = true,
 ["6218"] = true,
 ["17034:10:0"] = true,
 ["2672:10:0"] = true,
-["10938:10:0"] = true,
+["3017"] = true,
 ["3017:10:0"] = true,
-["6218:10:0"] = true,
-["10940"] = true,
+["10939:10:0"] = true,
+["10940:10:0"] = true,
 },
 ["settings"] = {
 ["journal_tailoring_show_rare"] = false,
@@ -94,15 +94,15 @@ AdvancedTooltipDB = {
 ["show_skinning_drops_alive"] = true,
 ["save_mining"] = true,
 ["save_fishing"] = true,
-["fishing_pool_cast_age"] = 25,
-["hide_jewelcrafting_skillline"] = false,
-["live_gather_guide_text_size"] = 12,
-["hide_lockpicking_skillline"] = false,
+["fishing_pool_cache_radius"] = 0.12,
 ["live_gather_guide_arrow_style"] = "QUEST",
+["live_gather_guide_text_size"] = 12,
 ["advanced_tooltips_drops"] = false,
+["hide_jewelcrafting_skillline"] = false,
+["hide_lockpicking_skillline"] = false,
 ["custom_pin_filters"] = {
 },
-["fishing_pool_cache_radius"] = 0.12,
+["fishing_pool_cast_age"] = 25,
 ["live_gather_guide_x"] = 0,
 ["live_gather_mode"] = "BLIZZARD",
 ["fishing_pool_cache_age"] = 25,
@@ -1362,6 +1362,27 @@ AdvancedTooltipDB = {
 ["t"] = 1796198390,
 ["icon"] = 134257,
 },
+{
+["y"] = 0.457,
+["x"] = 0.544,
+["item"] = 4304,
+["t"] = 1796227272,
+["icon"] = 134257,
+},
+{
+["y"] = 0.613,
+["x"] = 0.682,
+["item"] = 4304,
+["t"] = 1796227500,
+["icon"] = 134257,
+},
+{
+["y"] = 0.712,
+["x"] = 0.765,
+["item"] = 4304,
+["t"] = 1796227686,
+["icon"] = 134257,
+},
 },
 ["HERBALISM"] = {
 {
@@ -1505,6 +1526,54 @@ AdvancedTooltipDB = {
 ["x"] = 0.469,
 ["item"] = 8838,
 ["t"] = 1796198313,
+["icon"] = 134199,
+["mapID"] = 1425,
+},
+{
+["y"] = 0.518,
+["x"] = 0.541,
+["item"] = 8838,
+["t"] = 1796226688,
+["icon"] = 134199,
+["mapID"] = 1425,
+},
+{
+["y"] = 0.619,
+["x"] = 0.685,
+["item"] = 8838,
+["t"] = 1796228482,
+["icon"] = 134199,
+["mapID"] = 1425,
+},
+{
+["y"] = 0.547,
+["x"] = 0.611,
+["item"] = 8838,
+["t"] = 1796228692,
+["icon"] = 134199,
+["mapID"] = 1425,
+},
+{
+["y"] = 0.522,
+["x"] = 0.615,
+["item"] = 3821,
+["t"] = 1796228772,
+["icon"] = 134196,
+["mapID"] = 1425,
+},
+{
+["y"] = 0.431,
+["x"] = 0.576,
+["item"] = 8845,
+["t"] = 1796228901,
+["icon"] = 134529,
+["mapID"] = 1425,
+},
+{
+["y"] = 0.522,
+["x"] = 0.581,
+["item"] = 8838,
+["t"] = 1796229093,
 ["icon"] = 134199,
 ["mapID"] = 1425,
 },
@@ -9518,6 +9587,10 @@ AdvancedTooltipDB = {
 ["min"] = 2,
 ["max"] = 2,
 },
+[3821] = {
+["min"] = 2,
+["max"] = 2,
+},
 },
 [3252] = {
 [785] = {
@@ -9597,6 +9670,12 @@ AdvancedTooltipDB = {
 ["max"] = 3,
 },
 },
+[671] = {
+[8831] = {
+["min"] = 2,
+["max"] = 2,
+},
+},
 [766] = {
 [3357] = {
 ["min"] = 1,
@@ -9615,10 +9694,10 @@ AdvancedTooltipDB = {
 ["max"] = 1,
 },
 },
-[671] = {
-[8831] = {
-["min"] = 2,
-["max"] = 2,
+[2656] = {
+[8845] = {
+["min"] = 1,
+["max"] = 1,
 },
 },
 [1096] = {
@@ -9887,7 +9966,7 @@ AdvancedTooltipDB = {
 ["min"] = 1,
 ["max"] = 1,
 },
-[8165] = {
+[1708] = {
 ["min"] = 1,
 ["max"] = 1,
 },
@@ -9959,7 +10038,7 @@ AdvancedTooltipDB = {
 ["min"] = 1,
 ["max"] = 1,
 },
-[5128] = {
+[6906] = {
 ["min"] = 1,
 ["max"] = 1,
 },
@@ -9975,7 +10054,7 @@ AdvancedTooltipDB = {
 ["min"] = 1,
 ["max"] = 1,
 },
-[6906] = {
+[5128] = {
 ["min"] = 1,
 ["max"] = 1,
 },
@@ -10059,7 +10138,7 @@ AdvancedTooltipDB = {
 ["min"] = 2,
 ["max"] = 2,
 },
-[1708] = {
+[8165] = {
 ["min"] = 1,
 ["max"] = 1,
 },
@@ -10182,6 +10261,10 @@ AdvancedTooltipDB = {
 [3356] = {
 ["min"] = 1,
 ["max"] = 3,
+},
+[8845] = {
+["min"] = 1,
+["max"] = 1,
 },
 [3821] = {
 ["min"] = 1,

@@ -5,7 +5,7 @@ Altoholic_UI_Options = {
 ["Mail"] = {
 ["AutoCompletePriority"] = 1,
 ["GuildMailWarning"] = true,
-["LastExpiryWarning"] = 1796189464,
+["LastExpiryWarning"] = 1796241504,
 ["AutoCompleteRecipient"] = true,
 ["TimeToNextWarning"] = 3,
 },

@@ -76,13 +76,49 @@ ForeverLevelingBiSDB = {
 {
 ["id"] = 252467,
 },
+{
+["id"] = 254119,
+},
+{
+["id"] = 15061,
+},
+{
+["id"] = 10843,
+},
+{
+["id"] = 9415,
+},
+{
+["id"] = 22272,
+},
+{
+["id"] = 9474,
+},
+{
+["id"] = 254077,
+},
+{
+["id"] = 16697,
+},
+{
+["id"] = 9534,
+},
+{
+["id"] = 254093,
+},
+{
+["id"] = 13864,
+},
+{
+["id"] = 13865,
+},
 },
 ["setBank"] = {
 {
-[16] = "|cnIQ3:|Hitem:251534::::::::49:1484::11:::::::|h[Gnarled Necromancer's Staff]|h|r",
+[16] = "|cnIQ3:|Hitem:251534::::::::52:1484::11:::::::|h[Gnarled Necromancer's Staff]|h|r",
 },
 },
-["spec"] = "feral",
+["spec"] = "restoration",
 ["weapons"] = {
 ["DRUID:restoration"] = "held",
 },
