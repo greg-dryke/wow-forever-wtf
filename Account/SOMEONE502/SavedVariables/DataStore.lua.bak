@@ -1,27 +1,27 @@
 
 DataStore_GuildIDs = {
-["Set"] = {
-["Default..Only Moos"] = 1,
-},
-["Count"] = 1,
 ["List"] = {
 "Default..Only Moos",
+},
+["Count"] = 1,
+["Set"] = {
+["Default..Only Moos"] = 1,
 },
 }
 DataStore_GuildFactions = {
 "Horde",
 }
 DataStore_CharacterIDs = {
-["Set"] = {
-["Default..Skeuomorph Cow"] = 1,
-["Default..Banker Macbanks"] = 2,
-["Default..Skeu Elements"] = 3,
-},
-["Count"] = 3,
 ["List"] = {
 "Default..Skeuomorph Cow",
 "Default..Banker Macbanks",
 "Default..Skeu Elements",
+},
+["Count"] = 3,
+["Set"] = {
+["Default..Skeuomorph Cow"] = 1,
+["Default..Banker Macbanks"] = 2,
+["Default..Skeu Elements"] = 3,
 },
 }
 DataStore_CharacterGUIDs = {

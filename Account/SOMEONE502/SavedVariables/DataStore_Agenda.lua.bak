@@ -1,10 +1,10 @@
 
 DataStore_Agenda_Characters = {
 {
-["lastUpdate"] = 1796100860,
+["lastUpdate"] = 1796193266,
 },
 {
-["lastUpdate"] = 1796026776,
+["lastUpdate"] = 1796193163,
 },
 {
 ["lastUpdate"] = 1796071065,
@@ -22,5 +22,5 @@ DataStore_Agenda_Contacts = {
 DataStore_Agenda_Options = {
 ["WeeklyResetHour"] = 6,
 ["WeeklyResetDay"] = 2,
-["NextWeeklyReset"] = "2026-12-01",
+["NextWeeklyReset"] = "2026-12-08",
 }

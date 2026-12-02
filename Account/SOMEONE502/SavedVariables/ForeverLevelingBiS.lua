@@ -16,9 +16,9 @@ ForeverLevelingBiSDB = {
 ["y"] = -996.4564361572266,
 },
 ["weightProfiles"] = {
+["next"] = 2,
 ["sets"] = {
 ["DRUID:bear:twohand"] = {
-["picked"] = "p1",
 ["list"] = {
 {
 ["id"] = "p1",
@@ -38,20 +38,21 @@ ForeverLevelingBiSDB = {
 ["hastertng"] = 16.273,
 ["sta"] = 4.545,
 ["armor"] = 0.773,
-["critPct"] = 23.136,
-["armorbonus"] = 0.773,
 ["str"] = 2.227,
+["armorbonus"] = 0.773,
+["critPct"] = 23.136,
 },
 },
 },
 },
 },
+["picked"] = "p1",
 },
 },
-["next"] = 2,
 },
-["notesSeen"] = "1.4.0",
+["showGear"] = false,
 ["wishFolded"] = true,
+["notesSeen"] = "1.4.0",
 ["questsTabSeen"] = true,
 ["minimapButton"] = false,
 ["chars"] = {
@@ -81,11 +82,11 @@ ForeverLevelingBiSDB = {
 [16] = "|cnIQ3:|Hitem:251534::::::::49:1484::11:::::::|h[Gnarled Necromancer's Staff]|h|r",
 },
 },
-["spec"] = "bear",
+["spec"] = "feral",
+["sim"] = {
+},
 ["weapons"] = {
 ["DRUID:restoration"] = "held",
-},
-["sim"] = {
 },
 },
 ["Skeu Light-CAMWOW US2 Realm 3 PvE"] = {

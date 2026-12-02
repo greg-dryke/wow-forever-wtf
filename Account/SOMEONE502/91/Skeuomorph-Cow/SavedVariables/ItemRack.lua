@@ -4,7 +4,7 @@ ItemRackUser = {
 ["LastAudit"] = {
 ["Details"] = {
 },
-["Timestamp"] = "2026-11-30 23:33:54",
+["Timestamp"] = "2026-12-02 01:25:38",
 ["FixedCount"] = 0,
 ["IssuesFound"] = 0,
 },
@@ -55,29 +55,19 @@ ItemRackUser = {
 ["EnableEvents"] = "ON",
 ["EventState"] = {
 ["revision"] = 6,
-["frames"] = {
+["byEvent"] = {
 },
 ["order"] = {
 },
-["byEvent"] = {
-},
 ["schema"] = 1,
+["frames"] = {
+},
 ["nextFrameId"] = 4,
 },
 ["Locked"] = "OFF",
 ["OptSizeDefault"] = "ON",
 ["CharMenuWrapValue"] = 3,
 ["CurrentSet"] = "tank",
-["EnablePerSetQueues"] = "OFF",
-["EquipTimers"] = {
-[3] = {
-["id"] = "281276::::::::50:1484::11:::::::",
-["used"] = true,
-["time"] = 1309715.017,
-["hasPenalty"] = false,
-},
-},
-["SetMenuWrapValue"] = 3,
 ["QueueMigrationReport"] = {
 ["entriesQuarantined"] = 0,
 ["toVersion"] = 2,
@@ -95,11 +85,21 @@ ItemRackUser = {
 ["queuesCompacted"] = 0,
 ["slotKeysQuarantined"] = 0,
 },
-["EnableQueues"] = "ON",
-["QuickAccessMenuSide"] = "Saved",
+["EquipTimers"] = {
+[14] = {
+["id"] = "19120::::::::51:1484::11:::::::",
+["used"] = true,
+["time"] = 1398109.961,
+["hasPenalty"] = false,
+},
+},
+["SetMenuWrapValue"] = 3,
 ["Hidden"] = {
 "swimcloak",
 },
+["EnableQueues"] = "ON",
+["QuickAccessMenuSide"] = "Saved",
+["EnablePerSetQueues"] = "OFF",
 ["QueueSchemaVersion"] = 2,
 ["QueueMigrationBackup"] = {
 ["globalEnabled"] = {
@@ -198,9 +198,8 @@ ItemRackUser = {
 "280766::::::::43:1484::11:::::::",
 "271810::::::::43:1484::11:::::::",
 "279480::::::::46:1484::11:::::::",
-nil,
-"263411::::::::43:1484::11:::::::",
-0,
+[18] = "263411::::::::43:1484::11:::::::",
+[19] = 0,
 },
 ["icon"] = 5581315,
 ["old"] = {
@@ -213,7 +212,7 @@ nil,
 ["tank"] = {
 ["equip"] = {
 "275002::::::::46:1484::1::1:28:6326:::::",
-"277981::::::::46:1484::11:::::::",
+"19159::::::::51:1484::11:::::::",
 "281276::::::::50:1484::11:::::::",
 "5107::::::::43:1484:::::::::",
 "11193::::::::47:1484::11:::::::",
@@ -228,9 +227,8 @@ nil,
 "280766::::::::43:1484::11:::::::",
 "271810::::::::43:1484::11:::::::",
 "279480::::::::46:1484::11:::::::",
-nil,
-"263411::::::::43:1484::11:::::::",
-0,
+[18] = "263411::::::::43:1484::11:::::::",
+[19] = 0,
 },
 ["icon"] = 5581315,
 ["old"] = {
