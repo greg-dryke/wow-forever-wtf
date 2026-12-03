@@ -1,8 +1,5 @@
 
 MyslotSettings = {
-["minimap"] = {
-["hide"] = false,
-},
 ["defaultIgnore"] = {
 ["clear"] = {
 },
@@ -10,5 +7,8 @@ MyslotSettings = {
 },
 ["import"] = {
 },
+},
+["minimap"] = {
+["hide"] = false,
 },
 }

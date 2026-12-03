@@ -4,7 +4,7 @@ ItemRackUser = {
 ["LastAudit"] = {
 ["Details"] = {
 },
-["Timestamp"] = "2026-11-25 02:05:55",
+["Timestamp"] = "2026-12-03 00:53:02",
 ["FixedCount"] = 0,
 ["IssuesFound"] = 0,
 },
@@ -23,74 +23,56 @@ ItemRackUser = {
 "ItemRackUser.EventStack was missing. Initialized. (AUTO-FIXED)",
 },
 ["Timestamp"] = "2026-11-07 01:03:26",
-["IssuesFound"] = 1,
 ["FixedCount"] = 1,
+["IssuesFound"] = 1,
 },
 ["Equip20Scale"] = 1,
 ["OptSizeBigger"] = "OFF",
 ["OptScale"] = 1,
 ["OptSizeBiggest"] = "OFF",
-["Events"] = {
-["Enabled"] = {
+["Sets"] = {
+["~CombatQueue"] = {
+["equip"] = {
 },
-["Set"] = {
 },
-["ScriptApprovals"] = {
+["~BaseGear"] = {
+["equip"] = {
+},
+["old"] = {
+},
+},
+["~Unequip"] = {
+["equip"] = {
+},
 },
 },
 ["Queues"] = {
 },
-["EventStateMigrationVersion"] = 1,
+["EventStateMigrationReport"] = {
+["slotsMigrated"] = 0,
+["source"] = "none",
+["slotsReleasedForMismatch"] = 0,
+["slotsWithoutPrior"] = 0,
+["issues"] = {
+},
+["framesMigrated"] = 0,
+["candidates"] = 0,
+},
 ["QueuesEnabled"] = {
 },
-["BurntQueueItems"] = {
-},
 ["BreakoutSpacing"] = 4,
+["EventState"] = {
+["revision"] = 0,
+["schema"] = 1,
+["order"] = {
+},
+["frames"] = {
+},
+["byEvent"] = {
+},
+["nextFrameId"] = 1,
+},
 ["Locked"] = "OFF",
-["EnableEvents"] = "ON",
-["OptSizeDefault"] = "ON",
-["CharMenuWrapValue"] = 3,
-["EnablePerSetQueues"] = "OFF",
-["EquipTimers"] = {
-},
-["SetMenuWrapValue"] = 3,
-["QueueMigrationReport"] = {
-["entriesQuarantined"] = 0,
-["toVersion"] = 2,
-["legacySettingsAvailable"] = false,
-["enabledValuesVisited"] = 0,
-["queuesVisited"] = 0,
-["slotKeysNormalized"] = 0,
-["boundariesInserted"] = 0,
-["enabledValuesChanged"] = 0,
-["queuesQuarantined"] = 0,
-["fromVersion"] = 2,
-["enabledValuesQuarantined"] = 0,
-["entriesChanged"] = 0,
-["entriesVisited"] = 0,
-["queuesCompacted"] = 0,
-["slotKeysQuarantined"] = 0,
-},
-["Hidden"] = {
-},
-["QuickAccessMenuSide"] = "Saved",
-["EnableQueues"] = "ON",
-["QueueSchemaVersion"] = 2,
-["QueueMigrationBackup"] = {
-["globalEnabled"] = {
-},
-["global"] = {
-},
-["sets"] = {
-},
-["capturedAt"] = 1794035006,
-["setsEnabled"] = {
-},
-},
-["EventStack"] = {
-},
-["Buttons"] = {
-},
 ["LegacyEventStateBackup"] = {
 ["eventSets"] = {
 },
@@ -141,9 +123,8 @@ ItemRackUser = {
 ["Unequip"] = 1,
 ["Type"] = "Specialization",
 },
-["Drinking"] = {
-["Unequip"] = 1,
-["Type"] = "Buff",
+["Druid Travel"] = {
+["Type"] = "Stance",
 },
 ["Buffs Gained"] = {
 ["Type"] = "Script",
@@ -152,8 +133,9 @@ ItemRackUser = {
 ["Unequip"] = 1,
 ["Type"] = "Specialization",
 },
-["Druid Travel"] = {
-["Type"] = "Stance",
+["Drinking"] = {
+["Unequip"] = 1,
+["Type"] = "Buff",
 },
 },
 ["capturedFrom"] = "v4.58",
@@ -162,42 +144,60 @@ ItemRackUser = {
 ["sets"] = {
 },
 },
-["EventState"] = {
-["revision"] = 0,
-["schema"] = 1,
-["order"] = {
+["Buttons"] = {
 },
-["frames"] = {
+["EventStack"] = {
 },
-["byEvent"] = {
+["QueueMigrationBackup"] = {
+["globalEnabled"] = {
 },
-["nextFrameId"] = 1,
+["global"] = {
 },
-["EventStateMigrationReport"] = {
-["slotsMigrated"] = 0,
-["source"] = "none",
-["candidates"] = 0,
-["slotsWithoutPrior"] = 0,
-["issues"] = {
+["sets"] = {
 },
-["framesMigrated"] = 0,
-["slotsReleasedForMismatch"] = 0,
+["capturedAt"] = 1794035006,
+["setsEnabled"] = {
 },
+},
+["EquipTimers"] = {
+},
+["SetMenuWrapValue"] = 3,
+["EnablePerSetQueues"] = "OFF",
+["Hidden"] = {
+},
+["QuickAccessMenuSide"] = "Saved",
+["QueueMigrationReport"] = {
+["entriesQuarantined"] = 0,
+["toVersion"] = 2,
+["legacySettingsAvailable"] = false,
+["enabledValuesVisited"] = 0,
+["queuesVisited"] = 0,
+["slotKeysNormalized"] = 0,
+["boundariesInserted"] = 0,
+["enabledValuesChanged"] = 0,
+["queuesQuarantined"] = 0,
+["fromVersion"] = 2,
+["enabledValuesQuarantined"] = 0,
+["entriesChanged"] = 0,
+["entriesVisited"] = 0,
+["queuesCompacted"] = 0,
+["slotKeysQuarantined"] = 0,
+},
+["QueueSchemaVersion"] = 2,
+["EnableQueues"] = "ON",
+["CharMenuWrapValue"] = 3,
+["OptSizeDefault"] = "ON",
+["EnableEvents"] = "ON",
+["BurntQueueItems"] = {
+},
+["EventStateMigrationVersion"] = 1,
 ["MenuScale"] = 0.85,
-["Sets"] = {
-["~CombatQueue"] = {
-["equip"] = {
+["Events"] = {
+["Enabled"] = {
 },
+["ScriptApprovals"] = {
 },
-["~BaseGear"] = {
-["equip"] = {
-},
-["old"] = {
-},
-},
-["~Unequip"] = {
-["equip"] = {
-},
+["Set"] = {
 },
 },
 }

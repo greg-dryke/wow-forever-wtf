@@ -1,15 +1,15 @@
 
 Altoholic_SummaryTab_Options = {
-["CurrentMode"] = 9,
+["CurrentMode"] = 1,
 ["CurrentMisc"] = 0,
 ["CurrentLevels"] = 1,
-["CurrentColumn"] = "Name",
+["CurrentColumn"] = "Played",
 ["CurrentTradeSkill"] = 0,
 ["CurrentAltGroup"] = 0,
 ["CurrentLevelsMax"] = 60,
 ["CurrentLevelsMin"] = 1,
 ["CurrentBankType"] = 0,
-["SortAscending"] = true,
+["SortAscending"] = false,
 ["UseColorForTradeSkills"] = true,
 ["ShowGuildRank"] = false,
 ["CurrentRaces"] = 0,

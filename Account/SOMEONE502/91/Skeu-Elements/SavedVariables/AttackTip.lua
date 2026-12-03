@@ -19,6 +19,7 @@ AttackTip_SavedState = {
 ["heal"] = 0,
 ["offhandMin"] = 6.750000476837158,
 ["swingTime"] = 2.745000123977661,
+["weaponSpeed"] = 2.8,
 ["rangedMax"] = 0,
 ["weaponMax"] = 26.50000190734863,
 ["attackPower"] = 87,

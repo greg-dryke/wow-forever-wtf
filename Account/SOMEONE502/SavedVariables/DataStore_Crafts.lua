@@ -134,12 +134,17 @@ DataStore_Crafts_Characters = {
 821155,
 992547,
 },
-[2714] = {
-161672608,
-165291683,
-161661219,
-164275235,
-157406383,
+[2636] = {
+3284384,
+165633824,
+1667618,
+1054499,
+160328483,
+325539,
+1217699,
+820899,
+162640931,
+162641315,
 },
 [2645] = {
 159995936,
@@ -218,17 +223,12 @@ DataStore_Crafts_Characters = {
 357795,
 325167,
 },
-[2636] = {
-3284384,
-165633824,
-1667618,
-1054499,
-160328483,
-325539,
-1217699,
-820899,
-162640931,
-162641315,
+[2714] = {
+161672608,
+165291683,
+161661219,
+164275235,
+157406383,
 },
 },
 ["CategoryInfo"] = {
@@ -315,7 +315,7 @@ nil,
 },
 },
 },
-["lastUpdate"] = 1796241500,
+["lastUpdate"] = 1796280909,
 ["Indices"] = {
 ["Cooking"] = 3,
 ["Skinning"] = 2,
@@ -335,7 +335,7 @@ nil,
 {
 ["Professions"] = {
 },
-["lastUpdate"] = 1796193163,
+["lastUpdate"] = 1796280469,
 ["Indices"] = {
 },
 ["Ranks"] = {
@@ -356,20 +356,112 @@ nil,
 ["CurrentLevelName"] = "Cooking",
 },
 },
-["lastUpdate"] = 1796071065,
+["lastUpdate"] = 1796279673,
 ["Indices"] = {
 ["Cooking"] = 3,
 ["Mining"] = 1,
 ["Skinning"] = 2,
 },
 ["Ranks"] = {
-4915244,
+4915245,
 4915202,
 4915201,
 },
 },
+{
+["Professions"] = {
+{
+["Name"] = "Alchemy",
+["CurrentLevelName"] = "Alchemy",
+},
+{
+["Name"] = "Enchanting",
+["CurrentLevelName"] = "Enchanting",
+},
+{
+["Name"] = "Cooking",
+["CurrentLevelName"] = "Cooking",
+},
+{
+["Name"] = "Fishing",
+["CurrentLevelName"] = "Fishing",
+},
+},
+["lastUpdate"] = 1796280884,
+["Indices"] = {
+["Alchemy"] = 1,
+["Fishing"] = 4,
+["Cooking"] = 3,
+["Enchanting"] = 2,
+},
+["Ranks"] = {
+9830550,
+9830550,
+4915201,
+4915201,
+},
+},
+{
+["Professions"] = {
+{
+["Name"] = "Mining",
+["CurrentLevelName"] = "Mining",
+},
+{
+["Name"] = "Skinning",
+["CurrentLevelName"] = "Skinning",
+},
+},
+["lastUpdate"] = 1796277926,
+["Indices"] = {
+["Skinning"] = 2,
+["Mining"] = 1,
+},
+["Ranks"] = {
+4915210,
+4915235,
+},
+},
+{
+["Professions"] = {
+},
+["lastUpdate"] = 1796280804,
+["Indices"] = {
+},
+["Ranks"] = {
+},
+},
+{
+["Professions"] = {
+{
+["Name"] = "Mining",
+["CurrentLevelName"] = "Mining",
+},
+[3] = {
+["Name"] = "Cooking",
+["CurrentLevelName"] = "Cooking",
+},
+},
+["lastUpdate"] = 1796280783,
+["Indices"] = {
+["Cooking"] = 3,
+["Mining"] = 1,
+},
+["Ranks"] = {
+4915213,
+[3] = 4915201,
+},
+},
 }
 DataStore_Crafts_ArcheologyItems = {
+{
+},
+{
+},
+{
+},
+{
+},
 {
 },
 {
@@ -385,10 +477,10 @@ DataStore_Crafts_RecipeCategories = {
 [2718] = "Camping",
 [2633] = "Strength Food",
 [2635] = "Intellect Food",
-[2716] = "Camping",
-[2643] = "Attack Power Food",
-[2641] = "Spell Damage Food",
+[2594] = "SEASON OF DISCOVERY",
 [2426] = "Cooking",
+[2641] = "Spell Damage Food",
+[2643] = "Attack Power Food",
 [2645] = "Delightful Drinks",
 [2771] = "Armor Food",
 [2430] = "Fishing",
@@ -405,7 +497,7 @@ DataStore_Crafts_RecipeCategories = {
 [2640] = "Stamina Food",
 [2642] = "Combat Prowess Food",
 [2644] = "Fisherman's Delights",
-[2594] = "SEASON OF DISCOVERY",
+[2716] = "Camping",
 }
 DataStore_Crafts_Reagents = {
 }

@@ -5,9 +5,21 @@ DataStore_Auctions_Characters = {
 ["lastVisitDate"] = "2026/11/28 22:56",
 },
 {
-["lastUpdate"] = 1796193171,
+["lastUpdate"] = 1796280706,
 ["lastAuctionsScan"] = 1796026786,
-["lastVisitDate"] = "2026/12/02 00:32",
+["lastVisitDate"] = "2026/12/03 00:51",
+},
+{
+["lastUpdate"] = 1796278230,
+["lastVisitDate"] = "2026/12/03 00:10",
+},
+{
+["lastUpdate"] = 1796280355,
+["lastVisitDate"] = "2026/12/03 00:45",
+},
+{
+},
+{
 },
 {
 },

@@ -8,13 +8,34 @@ ForeverDungeonJournalCharacterDB = {
 },
 ["trackerSlots"] = {
 },
+["hearthSpot"] = {
+["y"] = 0.6412203311920166,
+["mapID"] = 1412,
+["name"] = "Bloodhoof Village",
+["x"] = 0.459793746471405,
+["v"] = 2,
+},
 ["arrowDone"] = {
 },
-["arrowChains"] = {
+["lootFilter"] = {
+["enabled"] = false,
+["classOnly"] = false,
+["recipes"] = false,
+["schools"] = {
 },
-["runTracker"] = {
+["matchAll"] = true,
+["resists"] = {
+},
+["weaponTypes"] = {
+},
+["stats"] = {
+},
+["armorTypes"] = {
+},
 },
 ["rpgKills"] = {
+},
+["runTracker"] = {
 },
 ["rpgQuests"] = {
 },
@@ -26,20 +47,6 @@ ForeverDungeonJournalCharacterDB = {
 ["runs"] = {
 },
 },
-["lootFilter"] = {
-["enabled"] = false,
-["classOnly"] = false,
-["recipes"] = false,
-["schools"] = {
-},
-["matchAll"] = true,
-["resists"] = {
-},
-["armorTypes"] = {
-},
-["stats"] = {
-},
-["weaponTypes"] = {
-},
+["arrowChains"] = {
 },
 }

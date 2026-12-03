@@ -4,7 +4,7 @@ ItemRackUser = {
 ["LastAudit"] = {
 ["Details"] = {
 },
-["Timestamp"] = "2026-11-25 01:50:36",
+["Timestamp"] = "2026-12-03 00:54:43",
 ["FixedCount"] = 0,
 ["IssuesFound"] = 0,
 },
@@ -50,12 +50,10 @@ ItemRackUser = {
 ["EnableEvents"] = "ON",
 ["OptSizeDefault"] = "ON",
 ["CharMenuWrapValue"] = 3,
-["EnableQueues"] = "ON",
+["EnablePerSetQueues"] = "OFF",
 ["EquipTimers"] = {
 },
 ["SetMenuWrapValue"] = 3,
-["Hidden"] = {
-},
 ["QueueMigrationReport"] = {
 ["entriesQuarantined"] = 0,
 ["toVersion"] = 2,
@@ -73,8 +71,10 @@ ItemRackUser = {
 ["queuesCompacted"] = 0,
 ["slotKeysQuarantined"] = 0,
 },
+["Hidden"] = {
+},
 ["QuickAccessMenuSide"] = "Saved",
-["EnablePerSetQueues"] = "OFF",
+["EnableQueues"] = "ON",
 ["QueueSchemaVersion"] = 2,
 ["QueueMigrationBackup"] = {
 ["globalEnabled"] = {
@@ -164,13 +164,13 @@ ItemRackUser = {
 },
 ["EventState"] = {
 ["revision"] = 0,
-["schema"] = 1,
-["order"] = {
-},
 ["frames"] = {
+},
+["order"] = {
 },
 ["byEvent"] = {
 },
+["schema"] = 1,
 ["nextFrameId"] = 1,
 },
 ["EventStateMigrationReport"] = {

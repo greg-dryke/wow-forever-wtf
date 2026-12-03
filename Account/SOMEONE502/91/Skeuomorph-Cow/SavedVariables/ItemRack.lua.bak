@@ -4,7 +4,7 @@ ItemRackUser = {
 ["LastAudit"] = {
 ["Details"] = {
 },
-["Timestamp"] = "2026-12-02 10:47:56",
+["Timestamp"] = "2026-12-03 00:53:48",
 ["FixedCount"] = 0,
 ["IssuesFound"] = 0,
 },
@@ -23,11 +23,124 @@ ItemRackUser = {
 "ItemRackUser.EventStack was missing. Initialized. (AUTO-FIXED)",
 },
 ["Timestamp"] = "2026-11-05 10:18:31",
-["FixedCount"] = 1,
 ["IssuesFound"] = 1,
+["FixedCount"] = 1,
 },
 ["Equip20Scale"] = 1,
 ["OptSizeBigger"] = "OFF",
+["Events"] = {
+["Enabled"] = {
+},
+["Set"] = {
+},
+["ScriptApprovals"] = {
+["Swimming"] = {
+["Type"] = "Script",
+["Script"] = "local set = \"swimcloak\"\nif IsSwimming() and not IsSetEquipped(set) then\n  EquipEventSet(set)\n  if not SwimmingEvent then\n    function SwimmingEvent()\n      if not IsSwimming() then\n        ItemRack.StopTimer(\"SwimmingEvent\")\n        UnequipEventSet()\n      end\n    end\n    ItemRack.CreateTimer(\"SwimmingEvent\",SwimmingEvent,.5,1)\n  end\n  ItemRack.StartTimer(\"SwimmingEvent\")\nend\n--[[Equips a set when swimming and breath gauge appears and unequips soon after you stop swimming.]]",
+["ApprovedBy"] = "interface",
+["Trigger"] = "MIRROR_TIMER_START",
+["Event"] = "Swimming",
+},
+},
+},
+["OptScale"] = 1,
+["OptSizeBiggest"] = "OFF",
+["Queues"] = {
+},
+["EventStateMigrationVersion"] = 1,
+["BurntQueueItems"] = {
+},
+["QueuesEnabled"] = {
+},
+["EnableEvents"] = "ON",
+["EventState"] = {
+["revision"] = 6,
+["frames"] = {
+},
+["order"] = {
+},
+["byEvent"] = {
+},
+["schema"] = 1,
+["nextFrameId"] = 4,
+},
+["Locked"] = "OFF",
+["OptSizeDefault"] = "ON",
+["CharMenuWrapValue"] = 3,
+["CurrentSet"] = "tank",
+["EnablePerSetQueues"] = "OFF",
+["EquipTimers"] = {
+},
+["SetMenuWrapValue"] = 3,
+["QueueMigrationReport"] = {
+["entriesQuarantined"] = 0,
+["toVersion"] = 2,
+["legacySettingsAvailable"] = false,
+["enabledValuesVisited"] = 0,
+["queuesVisited"] = 0,
+["slotKeysNormalized"] = 0,
+["boundariesInserted"] = 0,
+["enabledValuesChanged"] = 0,
+["queuesQuarantined"] = 0,
+["fromVersion"] = 2,
+["enabledValuesQuarantined"] = 0,
+["entriesChanged"] = 0,
+["entriesVisited"] = 0,
+["queuesCompacted"] = 0,
+["slotKeysQuarantined"] = 0,
+},
+["EnableQueues"] = "ON",
+["QuickAccessMenuSide"] = "Saved",
+["Hidden"] = {
+"swimcloak",
+},
+["QueueSchemaVersion"] = 2,
+["QueueMigrationBackup"] = {
+["globalEnabled"] = {
+},
+["global"] = {
+},
+["sets"] = {
+},
+["capturedAt"] = 1793895511,
+["setsEnabled"] = {
+},
+},
+["EventStack"] = {
+},
+["Buttons"] = {
+[15] = {
+["Top"] = 34.65652084350586,
+["MainDock"] = "TOPLEFT",
+["Left"] = 1249.610107421875,
+["MenuDock"] = "BOTTOMLEFT",
+},
+},
+["BreakoutSpacing"] = 4,
+["LegacyEventStateBackup"] = {
+["eventSets"] = {
+},
+["activeEvents"] = {
+},
+["events"] = {
+},
+["capturedFrom"] = "v4.58",
+["eventStack"] = {
+},
+["sets"] = {
+},
+},
+["EventStateMigrationReport"] = {
+["slotsMigrated"] = 0,
+["source"] = "none",
+["candidates"] = 0,
+["slotsWithoutPrior"] = 0,
+["issues"] = {
+},
+["framesMigrated"] = 0,
+["slotsReleasedForMismatch"] = 0,
+},
+["MenuScale"] = 0.85,
 ["Sets"] = {
 ["~BaseGear"] = {
 ["equip"] = {
@@ -108,9 +221,8 @@ ItemRackUser = {
 "270225::::::::52:1484::11:::::::",
 "271810::::::::43:1484::11:::::::",
 "279480::::::::46:1484::11:::::::",
-nil,
-"263411::::::::43:1484::11:::::::",
-0,
+[18] = "263411::::::::43:1484::11:::::::",
+[19] = 0,
 },
 ["icon"] = 5581315,
 ["old"] = {
@@ -138,210 +250,6 @@ nil,
 ["~Unequip"] = {
 ["equip"] = {
 },
-},
-},
-["OptScale"] = 1,
-["OptSizeBiggest"] = "OFF",
-["Queues"] = {
-},
-["EventStateMigrationReport"] = {
-["slotsMigrated"] = 0,
-["source"] = "none",
-["slotsReleasedForMismatch"] = 0,
-["slotsWithoutPrior"] = 0,
-["issues"] = {
-},
-["framesMigrated"] = 0,
-["candidates"] = 0,
-},
-["LegacyEventStateBackup"] = {
-["eventSets"] = {
-},
-["activeEvents"] = {
-},
-["events"] = {
-},
-["capturedFrom"] = "v4.58",
-["eventStack"] = {
-},
-["sets"] = {
-},
-},
-["QueuesEnabled"] = {
-},
-["BreakoutSpacing"] = 4,
-["EventState"] = {
-["revision"] = 6,
-["frames"] = {
-},
-["order"] = {
-},
-["byEvent"] = {
-},
-["schema"] = 1,
-["nextFrameId"] = 4,
-},
-["Locked"] = "OFF",
-["Buttons"] = {
-[15] = {
-["Top"] = 34.65652084350586,
-["MainDock"] = "TOPLEFT",
-["Left"] = 1249.610107421875,
-["MenuDock"] = "BOTTOMLEFT",
-},
-},
-["EventStack"] = {
-},
-["QueueMigrationBackup"] = {
-["globalEnabled"] = {
-},
-["global"] = {
-},
-["sets"] = {
-},
-["capturedAt"] = 1793895511,
-["setsEnabled"] = {
-},
-},
-["EnablePerSetQueues"] = "OFF",
-["EquipTimers"] = {
-{
-["id"] = "275002::::::::52:1484::1::1:28:6326:::::",
-["used"] = true,
-["time"] = 513012.197,
-["hasPenalty"] = false,
-},
-{
-["id"] = "19159::::::::52:1484::11:::::::",
-["used"] = true,
-["time"] = 513012.197,
-["hasPenalty"] = false,
-},
-{
-["id"] = "281276::::::::52:1484::11:::::::",
-["used"] = true,
-["time"] = 513012.197,
-["hasPenalty"] = false,
-},
-nil,
-{
-["id"] = "11193:8487:::::::52:1484::11:::::::",
-["used"] = true,
-["time"] = 513012.197,
-["hasPenalty"] = false,
-},
-{
-["id"] = "6788::::::::52:1484::11:::::::",
-["used"] = true,
-["time"] = 513012.197,
-["hasPenalty"] = false,
-},
-{
-["id"] = "274962:8487:::::::52:1484::11:::::::",
-["used"] = true,
-["time"] = 513012.197,
-["hasPenalty"] = false,
-},
-{
-["id"] = "270101:8484:::::::52:1484::11:::::::",
-["used"] = true,
-["time"] = 513012.197,
-["hasPenalty"] = false,
-},
-{
-["id"] = "3230:929:::::::52:1484::1::1:28:5249:::::",
-["used"] = true,
-["time"] = 513012.197,
-["hasPenalty"] = false,
-},
-{
-["id"] = "6727:8487:::::::52:1484::11:::::::",
-["used"] = true,
-["time"] = 513012.197,
-["hasPenalty"] = false,
-},
-{
-["id"] = "275045::::::::52:1484::11:::::::",
-["used"] = true,
-["time"] = 513012.197,
-["hasPenalty"] = false,
-},
-{
-["id"] = "273032::::::::52:1484::1::1:28:4512:::::",
-["used"] = true,
-["time"] = 513012.197,
-["hasPenalty"] = false,
-},
-{
-["id"] = "19120::::::::52:1484::11:::::::",
-["used"] = true,
-["time"] = 513012.197,
-["hasPenalty"] = false,
-},
-{
-["id"] = "270225::::::::52:1484::11:::::::",
-["used"] = true,
-["time"] = 512519.313,
-["hasPenalty"] = false,
-},
-{
-["id"] = "271810::::::::52:1484::11:::::::",
-["used"] = true,
-["time"] = 513012.197,
-["hasPenalty"] = false,
-},
-{
-["id"] = "279480:8205:::::::52:1484::11:::::::",
-["used"] = true,
-["time"] = 513012.197,
-["hasPenalty"] = false,
-},
-},
-["CurrentSet"] = "tank",
-["QueueMigrationReport"] = {
-["entriesQuarantined"] = 0,
-["toVersion"] = 2,
-["legacySettingsAvailable"] = false,
-["enabledValuesVisited"] = 0,
-["queuesVisited"] = 0,
-["slotKeysNormalized"] = 0,
-["boundariesInserted"] = 0,
-["enabledValuesChanged"] = 0,
-["queuesQuarantined"] = 0,
-["fromVersion"] = 2,
-["enabledValuesQuarantined"] = 0,
-["entriesChanged"] = 0,
-["entriesVisited"] = 0,
-["queuesCompacted"] = 0,
-["slotKeysQuarantined"] = 0,
-},
-["QuickAccessMenuSide"] = "Saved",
-["EnableQueues"] = "ON",
-["Hidden"] = {
-"swimcloak",
-},
-["QueueSchemaVersion"] = 2,
-["SetMenuWrapValue"] = 3,
-["CharMenuWrapValue"] = 3,
-["OptSizeDefault"] = "ON",
-["EnableEvents"] = "ON",
-["BurntQueueItems"] = {
-},
-["EventStateMigrationVersion"] = 1,
-["MenuScale"] = 0.85,
-["Events"] = {
-["Enabled"] = {
-},
-["ScriptApprovals"] = {
-["Swimming"] = {
-["Type"] = "Script",
-["Script"] = "local set = \"swimcloak\"\nif IsSwimming() and not IsSetEquipped(set) then\n  EquipEventSet(set)\n  if not SwimmingEvent then\n    function SwimmingEvent()\n      if not IsSwimming() then\n        ItemRack.StopTimer(\"SwimmingEvent\")\n        UnequipEventSet()\n      end\n    end\n    ItemRack.CreateTimer(\"SwimmingEvent\",SwimmingEvent,.5,1)\n  end\n  ItemRack.StartTimer(\"SwimmingEvent\")\nend\n--[[Equips a set when swimming and breath gauge appears and unequips soon after you stop swimming.]]",
-["ApprovedBy"] = "interface",
-["Trigger"] = "MIRROR_TIMER_START",
-["Event"] = "Swimming",
-},
-},
-["Set"] = {
 },
 },
 }

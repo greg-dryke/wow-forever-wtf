@@ -12,33 +12,59 @@ DataStore_Talents_Characters = {
 ["Glyphs"] = {
 },
 },
+{
+["Glyphs"] = {
+},
+},
+{
+["Glyphs"] = {
+},
+},
+{
+["Glyphs"] = {
+},
+},
+{
+["Glyphs"] = {
+},
+},
 }
 DataStore_Talents_Specializations = {
 41,
 73,
 105,
+137,
+73,
+169,
+201,
 }
 DataStore_Talents_SpecializationInfos = {
 ["Roles"] = {
-["Set"] = {
-["DAMAGER"] = 1,
-},
-["Count"] = 1,
 ["List"] = {
 "DAMAGER",
 },
+["Count"] = 1,
+["Set"] = {
+["DAMAGER"] = 1,
+},
 },
 ["Names"] = {
-["Set"] = {
-["Druid"] = 1,
-["Shaman"] = 3,
-["Hunter"] = 2,
-},
-["Count"] = 3,
 ["List"] = {
 "Druid",
 "Hunter",
 "Shaman",
+"Priest",
+"Mage",
+"Paladin",
+},
+["Count"] = 6,
+["Set"] = {
+["Druid"] = 1,
+["Shaman"] = 3,
+["Priest"] = 4,
+["Hunter"] = 2,
+["Paladin"] = 6,
+["Mage"] = 5,
 },
 },
 }
